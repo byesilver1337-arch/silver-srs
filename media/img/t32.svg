@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" role="img" aria-labelledby="t title desc">
+  <title id="t">Точки восстановления системы</title>
+  <desc id="desc">Схема: точка восстановления, изменения в системе, вторая точка, сбой и откат к точке восстановления</desc>
+  <rect width="1200" height="540" fill="#f7fafc"/>
+  <text x="600" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#16202c">Как работают точки восстановления</text>
+  <text x="600" y="98" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#5b6b7c">система сохраняет состояние реестра и системных файлов, но не пользовательские данные</text>
+
+  <line x1="110" y1="300" x2="1090" y2="300" stroke="#9fb0c3" stroke-width="4"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/>
+    </marker>
+    <marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d64545"/>
+    </marker>
+  </defs>
+
+  <circle cx="180" cy="300" r="16" fill="#1f6feb"/>
+  <text x="180" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#16202c">Точка 1</text>
+  <text x="180" y="352" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#5b6b7c">чистая система</text>
+
+  <circle cx="470" cy="300" r="12" fill="#ff7a18"/>
+  <text x="470" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#16202c">Обновления</text>
+  <text x="470" y="352" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#5b6b7c">драйверы, программы</text>
+
+  <circle cx="730" cy="300" r="16" fill="#1f6feb"/>
+  <text x="730" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#16202c">Точка 2</text>
+  <text x="730" y="352" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#5b6b7c">рабочее состояние</text>
+
+  <circle cx="980" cy="300" r="16" fill="#d64545"/>
+  <text x="980" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#16202c">Сбой</text>
+  <text x="980" y="352" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#5b6b7c">ошибки, BSOD</text>
+
+  <path d="M980,236 C980,150 730,150 730,236" fill="none" stroke="#d64545" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#a2)"/>
+  <text x="855" y="135" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" fill="#d64545">откат к точке 2</text>
+
+  <rect x="110" y="420" width="980" height="70" rx="14" fill="#ffffff" stroke="#dbe3ec"/>
+  <text x="600" y="462" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#16202c">Правило: точки восстановления не заменяют резервную копию личных файлов</text>
+
+  <text x="600" y="522" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#5b6b7c">Схема составлена для учебного проекта · СРС 1.2</text>
+</svg>

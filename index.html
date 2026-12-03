@@ -1,0 +1,1965 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный одностраничный сайт СРС 1.2: 36 тем по обслуживанию, настройке аппаратного и программного обеспечения ПК, установке операционных систем.">
+  <meta name="theme-color" content="#0b3d91">
+  <title>Обслуживание и настройка ПК — СРС 1.2</title>
+  <link rel="icon" href="media/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержанию</a>
+
+  <div class="progress" aria-hidden="true"><div class="progress__bar" id="progress-bar"></div></div>
+
+  <div class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="Обслуживание и настройка ПК — в начало страницы">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="34" height="34" focusable="false">
+          <rect width="64" height="64" rx="14" fill="#0b3d91"></rect>
+          <rect x="16" y="16" width="32" height="32" rx="6" fill="none" stroke="#8fc0ff" stroke-width="3"></rect>
+          <rect x="24" y="24" width="16" height="16" rx="2" fill="#ff7a18"></rect>
+          <g stroke="#8fc0ff" stroke-width="3" stroke-linecap="round">
+            <path d="M24 8v6M32 8v6M40 8v6M24 50v6M32 50v6M40 50v6M8 24h6M8 32h6M8 40h6M50 24h6M50 32h6M50 40h6"></path>
+          </g>
+        </svg>
+      </span>
+      <span class="brand__text">Обслуживание и настройка ПК</span>
+    </a>
+    <div class="topbar__actions">
+      <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Включить тёмную тему" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"></circle>
+          <path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+          <path d="M21 13.2A8.5 8.5 0 1 1 10.8 3a7 7 0 0 0 10.2 10.2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+        </svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Открыть меню тем" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <header class="hero" id="top">
+    <div class="hero__text">
+      <p class="eyebrow">СРС 1.2 · РО 1.2 · учебный проект</p>
+      <h1>Обслуживание и настройка ПК</h1>
+      <p class="lead">Одна страница, 36 тем: от архитектуры фон Неймана и выбора комплектующих до установки Windows, диагностики, безопасности и резервного копирования. Все медиа — реальные фотографии и записи с указанием авторов.</p>
+      <ul class="hero__stats" aria-label="Кратко о проекте">
+        <li><strong>36</strong><span>тем</span></li>
+        <li><strong>4</strong><span>раздела</span></li>
+        <li><strong>10+</strong><span>интерактивов</span></li>
+        <li><strong>6</strong><span>видео</span></li>
+      </ul>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#tema-1">Начать изучение</a>
+        <a class="btn" href="#news">Новости и тренды</a>
+      </div>
+    </div>
+
+    <aside class="student-card" aria-labelledby="student-title">
+      <img class="student-card__avatar" src="media/img/avatar.svg" alt="Аватар студента (заглушка)" width="400" height="400">
+      <h2 class="student-card__name" id="student-title">Мустакимов Исмаил студента</h2>
+      <p class="student-card__meta">Группа: 2-пвт-25-2 · Курс: 2<br>Специальность: программное обеспеченние</p>
+      <p class="student-card__bio">Интересуюсь сборкой и диагностикой ПК, настройкой Windows и автоматизацией обслуживания. В этом проекте собрал 36 тем, чтобы связать теорию с практикой.</p>
+      <ul class="student-card__contacts">
+        <li><a href="mailto:student@example.com">student@example.com</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+      <p class="student-card__note">Данные-заглушки: замените на свои ФИО, группу и контакты.</p>
+    </aside>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="site-nav" aria-label="Меню тем">
+      <div class="sidebar__head">
+        <h2 class="sidebar__title">Темы</h2>
+        <button class="icon-btn sidebar__close" id="nav-close" type="button" aria-label="Закрыть меню">×</button>
+      </div>
+      <label class="search-label" for="nav-search">Поиск по темам</label>
+      <input class="search" id="nav-search" type="search" placeholder="Например: SSD, BIOS, вирус" autocomplete="off">
+      <p class="search-count" id="search-count" role="status" aria-live="polite">36 тем</p>
+      <nav class="nav" aria-label="Список всех тем">
+        <div class="nav-group" data-group>
+          <h3 class="nav-group__title">Аппаратное обеспечение</h3>
+          <ol class="nav-list">
+            <li><a href="#tema-1" data-keywords="hardware железо устройства периферия интерфейс">01. Основные понятия аппаратного обеспечения</a></li>
+            <li><a href="#tema-2" data-keywords="классификация компьютеров сервер ноутбук моноблок">02. Классификация компьютеров</a></li>
+            <li><a href="#tema-3" data-keywords="фон нейман архитектура принципы память алу">03. Архитектура ПК: принципы фон Неймана</a></li>
+            <li><a href="#tema-4" data-keywords="системный блок корпус atx состав">04. Системный блок</a></li>
+            <li><a href="#tema-5" data-keywords="материнская плата motherboard сокет чипсет pcie m2">05. Материнская плата</a></li>
+            <li><a href="#tema-6" data-keywords="процессор cpu ядра частота кэш tdp intel amd">06. Процессор</a></li>
+            <li><a href="#tema-7" data-keywords="озу ram ddr4 ddr5 hdd ssd nvme накопитель">07. Оперативная память и накопители</a></li>
+            <li><a href="#tema-8" data-keywords="блок питания psu 80 plus периферия">08. Блок питания и периферия</a></li>
+            <li><a href="#tema-9" data-keywords="охлаждение кулер сжо термопаста пыль вентилятор">09. Средства охлаждения</a></li>
+            <li><a href="#tema-10" data-keywords="жизненный цикл утилизация обслуживание">10. Жизненный цикл компьютера</a></li>
+            <li><a href="#tema-11" data-keywords="сборка разборка монтаж пк">11. Сборка и разборка</a></li>
+            <li><a href="#tema-12" data-keywords="аппаратное обслуживание профилактика чистка">12. Обслуживание аппаратной части</a></li>
+          </ol>
+        </div>
+        <div class="nav-group" data-group>
+          <h3 class="nav-group__title">Программное обеспечение и ОС</h3>
+          <ol class="nav-list" start="13">
+            <li><a href="#tema-13" data-keywords="программное обеспечение системное прикладное по">13. Понятие программного обеспечения</a></li>
+            <li><a href="#tema-14" data-keywords="операционная система функции процессы память">14. Функции операционной системы</a></li>
+            <li><a href="#tema-15" data-keywords="драйверы служебные программы диспетчер устройств">15. Драйверы и служебные программы</a></li>
+            <li><a href="#tema-16" data-keywords="утилиты диагностика memtest crystaldiskinfo cpu-z">16. Утилиты диагностики</a></li>
+            <li><a href="#tema-17" data-keywords="мониторинг температура hwinfo hwmonitor afterburner">17. Мониторинг температуры</a></li>
+            <li><a href="#tema-18" data-keywords="антивирус defender защита фишинг брандмауэр">18. Антивирусные программы</a></li>
+            <li><a href="#tema-19" data-keywords="архиватор 7-zip zip rar менеджер файлов">19. Архиваторы и менеджеры файлов</a></li>
+            <li><a href="#tema-20" data-keywords="резервное копирование бэкап 3-2-1 veeam">20. Резервное копирование</a></li>
+            <li><a href="#tema-21" data-keywords="оптимизация очистка автозагрузка службы trim">21. Оптимизация ОС</a></li>
+            <li><a href="#tema-22" data-keywords="подготовка установка флешка rufus ventoy tpm">22. Подготовка к установке ОС</a></li>
+          </ol>
+        </div>
+        <div class="nav-group" data-group>
+          <h3 class="nav-group__title">Установка и настройка ОС</h3>
+          <ol class="nav-list" start="23">
+            <li><a href="#tema-23" data-keywords="установка windows 11 этапы oobe">23. Установка Windows</a></li>
+            <li><a href="#tema-24" data-keywords="настройка ос драйверы обновления">24. Установка и настройка ОС</a></li>
+            <li><a href="#tema-25" data-keywords="учетная запись пользователь пароль pin uac">25. Учётные записи</a></li>
+            <li><a href="#tema-26" data-keywords="автозагрузка диспетчер задач autoruns startup">26. Автозагрузка приложений</a></li>
+            <li><a href="#tema-27" data-keywords="очистка временные файлы мусор storage sense">27. Очистка системы</a></li>
+            <li><a href="#tema-28" data-keywords="восстановление сбой безопасный режим winre sfc">28. Восстановление после сбоев</a></li>
+            <li><a href="#tema-29" data-keywords="сеть wi-fi ethernet ip dns роутер интернет">29. Сеть и интернет</a></li>
+            <li><a href="#tema-30" data-keywords="bios uefi secure boot загрузочная флешка прошивка">30. BIOS/UEFI и загрузочные носители</a></li>
+          </ol>
+        </div>
+        <div class="nav-group" data-group>
+          <h3 class="nav-group__title">Обслуживание и безопасность</h3>
+          <ol class="nav-list" start="31">
+            <li><a href="#tema-31" data-keywords="разделы диска mbr gpt ntfs форматирование">31. Разделы и форматирование</a></li>
+            <li><a href="#tema-32" data-keywords="точка восстановления откат vss">32. Точки восстановления</a></li>
+            <li><a href="#tema-33" data-keywords="безопасность резервная копия bitlocker шифрование">33. Безопасность и бэкап</a></li>
+            <li><a href="#tema-34" data-keywords="реестр regedit службы services autoruns">34. Реестр и системные службы</a></li>
+            <li><a href="#tema-35" data-keywords="техническое обслуживание регламент smart">35. Комплексное ТО</a></li>
+            <li><a href="#tema-36" data-keywords="контрольный урок тест квиз итоги">36. Контрольный урок</a></li>
+          </ol>
+        </div>
+      </nav>
+      <div class="sidebar__foot">
+        <a href="#news">Новости и тренды</a>
+        <a href="#feedback">Обратная связь</a>
+      </div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebar-overlay" hidden></div>
+
+    <main class="content" id="content">
+      <section class="news" id="news" aria-labelledby="news-title">
+        <div class="section-head">
+          <p class="eyebrow">Актуально в 2024–2025</p>
+          <h2 id="news-title">Новости и тренды</h2>
+          <p>Коротко о том, что меняет обслуживание и настройку ПК прямо сейчас. Даты и ссылки ведут на официальные источники.</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card">
+            <p class="news-card__date"><time datetime="2024-10-01">1 октября 2024</time></p>
+            <h3>Windows 11 24H2</h3>
+            <p>Крупное обновление Windows 11: улучшения безопасности, поддержка новых платформ и обновлённые требования к оборудованию.</p>
+            <a href="https://learn.microsoft.com/ru-ru/windows/release-health/windows11-release-information" target="_blank" rel="noopener">Microsoft Learn: сведения о выпуске →</a>
+          </article>
+          <article class="news-card">
+            <p class="news-card__date"><time datetime="2024">2024–2025</time></p>
+            <h3>DDR5 и PCIe 5.0</h3>
+            <p>DDR5 становится стандартом для новых платформ, а PCIe 5.0 уже используется в видеокартах и NVMe-накопителях. При сборке важно проверять поддержку платой и процессором.</p>
+            <a href="https://www.jedec.org/standards-documents/docs/jesd79-5" target="_blank" rel="noopener">JEDEC: стандарт DDR5 →</a>
+          </article>
+          <article class="news-card">
+            <p class="news-card__date"><time datetime="2025">2025</time></p>
+            <h3>NVMe Gen5 SSD</h3>
+            <p>Накопители PCIe 5.0 дают скорость выше 10 ГБ/с, но сильнее греются. Для них особенно важны радиатор и правильный воздушный поток в корпусе.</p>
+            <a href="https://semiconductor.samsung.com/consumer-storage/internal-ssd/9100-pro/" target="_blank" rel="noopener">Samsung 9100 PRO →</a>
+          </article>
+          <article class="news-card">
+            <p class="news-card__date"><time datetime="2024">2024–2025</time></p>
+            <h3>UEFI Secure Boot</h3>
+            <p>Проверка подписи загрузчика остаётся обязательным требованием для Windows 11. При установке ОС режим UEFI и Secure Boot должны быть включены.</p>
+            <a href="https://learn.microsoft.com/ru-ru/windows-hardware/design/device-experiences/oem-secure-boot" target="_blank" rel="noopener">Microsoft Learn: Secure Boot →</a>
+          </article>
+        </div>
+        <p class="news-updated">Последнее обновление сайта: <span id="last-updated">—</span></p>
+      </section>
+
+      <div class="topics" id="topics">
+        <section class="topic" id="tema-1" data-topic="1" data-category="hardware" aria-labelledby="h-tema-1">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">01</span>
+            <h2 id="h-tema-1">Основные понятия аппаратного обеспечения. Устройства ПК</h2>
+            <button class="like" type="button" data-like="1" aria-pressed="false" aria-label="Поставить лайк теме 1">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="1">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Аппаратное обеспечение (hardware) — это все физические устройства компьютера: процессор, память, накопители, платы, блок питания и периферия. Внутренние устройства находятся в системном блоке и связаны шинами и интерфейсами (PCIe, SATA, USB), внешние подключаются через порты и беспроводные интерфейсы.</p>
+              <p>«Железо» не работает само по себе: программы задают последовательность операций, а аппаратура их выполняет. Понимание связки «устройство — интерфейс — драйвер» помогает правильно собирать ПК и искать причины неисправностей.</p>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>hardware</li><li>системный блок</li><li>периферия</li><li>интерфейс</li><li>шина</li><li>форм-фактор</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://ru.wikipedia.org/wiki/Аппаратное_обеспечение" target="_blank" rel="noopener">Wikipedia — «Аппаратное обеспечение»</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: компьютерные комплектующие на рабочем столе">
+                <img src="media/img/t01.jpg" alt="Компьютерные комплектующие и провода на рабочем столе" width="1920" height="1282" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Computer_hardware_with_tangled_wires_and_components_in_a_workstation_setting_during_afternoon.jpg" target="_blank" rel="noopener">Shixart1985</a> / Wikimedia Commons, CC BY 2.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-2" data-topic="2" data-category="hardware" aria-labelledby="h-tema-2">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">02</span>
+            <h2 id="h-tema-2">Классификация компьютеров и их компонентов</h2>
+            <button class="like" type="button" data-like="2" aria-pressed="false" aria-label="Поставить лайк теме 2">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="2">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Компьютеры классифицируют по назначению, конструкции и производительности. Внутри одного класса компоненты часто унифицированы: форм-факторы ATX, micro-ATX и Mini-ITX, модули DDR4/DDR5, слоты PCIe и M.2. Благодаря этому ремонт и модернизация остаются предсказуемыми.</p>
+              <table class="table">
+                <caption>Классы компьютеров и их особенности</caption>
+                <thead>
+                  <tr><th scope="col">Класс</th><th scope="col">Пример</th><th scope="col">Особенности</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Персональный</td><td>Ноутбук, десктоп</td><td>Универсальные задачи, модернизация</td></tr>
+                  <tr><td>Сервер</td><td>Стоечный сервер</td><td>Работа 24/7, ECC-память, удалённое управление</td></tr>
+                  <tr><td>Встраиваемый</td><td>Одноплатный ПК</td><td>Компактность, низкое энергопотребление</td></tr>
+                  <tr><td>Суперкомпьютер</td><td>Вычислительный кластер</td><td>Максимальная производительность и охлаждение</td></tr>
+                </tbody>
+              </table>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>десктоп</li><li>ноутбук</li><li>сервер</li><li>одноплатный ПК</li><li>моноблок</li><li>кластер</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://ru.wikipedia.org/wiki/Компьютер" target="_blank" rel="noopener">Wikipedia — «Компьютер»</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: ноутбук и настольный компьютер">
+                <img src="media/img/t02.jpg" alt="Ноутбук Acer рядом с настольным компьютером и монитором" width="1920" height="1440" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Acer_Aspire_4920G_laptop_with_Acer_Aspire_M1800_desktop_20091117.jpg" target="_blank" rel="noopener">Cutajarc</a> / Wikimedia Commons, Public domain</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-3" data-topic="3" data-category="hardware" aria-labelledby="h-tema-3">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">03</span>
+            <h2 id="h-tema-3">Архитектура ПК: принципы фон Неймана</h2>
+            <button class="like" type="button" data-like="3" aria-pressed="false" aria-label="Поставить лайк теме 3">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="3">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Архитектура фон Неймана описывает компьютер через память, устройство управления, арифметико-логическое устройство (АЛУ) и устройства ввода-вывода. Ключевая идея — хранимая программа: команды и данные лежат в одной памяти, а процессор выбирает и выполняет их последовательно.</p>
+              <p>Современные процессоры ускоряют эту модель конвейерами, кэшем и несколькими ядрами, но логика «выборка — дешифрация — выполнение» остаётся базовой.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-3-1" type="button" aria-expanded="false" aria-controls="acc-3-1">Двоичное кодирование<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-3-1" role="region" aria-labelledby="accbtn-3-1" hidden><p>Любая информация — числа, текст, команды — представляется в двоичном виде.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-3-2" type="button" aria-expanded="false" aria-controls="acc-3-2">Программное управление<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-3-2" role="region" aria-labelledby="accbtn-3-2" hidden><p>Последовательность операций задаётся программой, а не изменением схемы устройства.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-3-3" type="button" aria-expanded="false" aria-controls="acc-3-3">Однородность памяти<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-3-3" role="region" aria-labelledby="accbtn-3-3" hidden><p>Команды и данные хранятся вместе, поэтому программа может обрабатывать собственный код.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-3-4" type="button" aria-expanded="false" aria-controls="acc-3-4">Адресность<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-3-4" role="region" aria-labelledby="accbtn-3-4" hidden><p>Каждая ячейка памяти имеет адрес, по которому процессор к ней обращается.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-3-5" type="button" aria-expanded="false" aria-controls="acc-3-5">Последовательное выполнение<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-3-5" role="region" aria-labelledby="accbtn-3-5" hidden><p>Команды выполняются по порядку; ускорение достигается конвейером и предсказанием переходов.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>хранимая программа</li><li>АЛУ</li><li>устройство управления</li><li>адресность</li><li>конвейер</li><li>кэш</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://ru.wikipedia.org/wiki/Архитектура_фон_Неймана" target="_blank" rel="noopener">Wikipedia — «Архитектура фон Неймана»</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить схему архитектуры фон Неймана">
+                <img src="media/img/t03.svg" alt="Схема архитектуры фон Неймана: память, устройство управления, АЛУ, ввод и вывод" width="1200" height="760" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Схема: автор проекта. Память хранит и команды, и данные.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-4" data-topic="4" data-category="hardware" aria-labelledby="h-tema-4">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">04</span>
+            <h2 id="h-tema-4">Системный блок: состав и назначение устройств</h2>
+            <button class="like" type="button" data-like="4" aria-pressed="false" aria-label="Поставить лайк теме 4">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="4">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Системный блок — корпус с материнской платой, процессором, оперативной памятью, накопителями, блоком питания и системой охлаждения. Корпус защищает компоненты, обеспечивает воздушный поток и шумоизоляцию, а также задаёт форм-фактор сборки.</p>
+              <p>Внутри важны крепления, кабель-менеджмент и запас места для длинной видеокарты и высокого радиатора. Пыль, плохой поток воздуха и перетянутые кабели — частые причины перегрева и нестабильности.</p>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>корпус</li><li>ATX</li><li>micro-ATX</li><li>Mini-ITX</li><li>воздушный поток</li><li>кабель-менеджмент</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://ru.wikipedia.org/wiki/Системный_блок" target="_blank" rel="noopener">Wikipedia — «Системный блок»</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: открытый корпус компьютера">
+                <img src="media/img/t04.jpg" alt="Открытый ATX-корпус с материнской платой, кулером и кабелями" width="1920" height="1440" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:ATX_computer_case_-_left_-_2018-05-18.jpg" target="_blank" rel="noopener">Bretwa</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-5" data-topic="5" data-category="hardware" aria-labelledby="h-tema-5">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">05</span>
+            <h2 id="h-tema-5">Материнская плата: назначение, структура, интерфейсы</h2>
+            <button class="like" type="button" data-like="5" aria-pressed="false" aria-label="Поставить лайк теме 5">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="5">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Материнская плата связывает все компоненты и определяет совместимость сборки. На ней расположены сокет процессора, слоты DIMM для памяти, разъёмы PCIe и M.2, порты SATA, цепи питания VRM, чипсет и микросхема BIOS/UEFI.</p>
+              <p>При выборе платы проверяют сокет и чипсет, поддерживаемые модули памяти, количество линий PCIe, размер платы и набор портов на задней панели. BIOS/UEFI связывает «железо» с операционной системой.</p>
+              <table class="table">
+                <caption>Основные интерфейсы материнской платы</caption>
+                <thead>
+                  <tr><th scope="col">Интерфейс</th><th scope="col">Для чего</th><th scope="col">Кратко</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>PCIe x16</td><td>Видеокарта</td><td>Основной слот расширения</td></tr>
+                  <tr><td>M.2 NVMe</td><td>SSD</td><td>Прямое подключение к PCIe</td></tr>
+                  <tr><td>SATA</td><td>HDD и SATA-SSD</td><td>До 6 Гбит/с</td></tr>
+                  <tr><td>USB</td><td>Периферия</td><td>Внешние устройства</td></tr>
+                  <tr><td>HDMI / DisplayPort</td><td>Монитор</td><td>Видеовыход</td></tr>
+                </tbody>
+              </table>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>сокет</li><li>чипсет</li><li>VRM</li><li>DIMM</li><li>PCIe</li><li>M.2</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://ru.wikipedia.org/wiki/Материнская_плата" target="_blank" rel="noopener">Wikipedia — «Материнская плата»</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: материнская плата ASRock A320M-DVS">
+                <img src="media/img/t05.jpg" alt="Материнская плата ASRock A320M-DVS: сокет AM4, слоты DDR4, PCIe и M.2" width="1920" height="2091" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:2023_P%C5%82yta_g%C5%82%C3%B3wna_ASRock_A320M-DVS.jpg" target="_blank" rel="noopener">Jacek Halicki</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-6" data-topic="6" data-category="hardware" aria-labelledby="h-tema-6">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">06</span>
+            <h2 id="h-tema-6">Процессор: характеристики и роль в вычислениях</h2>
+            <button class="like" type="button" data-like="6" aria-pressed="false" aria-label="Поставить лайк теме 6">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="6">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Процессор выполняет команды программы и производит вычисления. Его ключевые параметры — количество ядер и потоков, тактовая частота, кэш L1–L3, теплопакет TDP, техпроцесс и поддерживаемые инструкции.</p>
+              <p>Производительность зависит не только от частоты, но и от IPC — числа инструкций за такт, поэтому сравнивать процессоры нужно по реальным тестам. Для стабильной работы важны охлаждение и совместимость с сокетом и чипсетом.</p>
+              <div class="tabs" data-tabs>
+                <div class="tabs__nav" role="tablist" aria-label="Характеристики процессора">
+                  <button class="tabs__btn is-active" id="tab-6-1" type="button" role="tab" aria-selected="true" aria-controls="panel-6-1">Параметры</button>
+                  <button class="tabs__btn" id="tab-6-2" type="button" role="tab" aria-selected="false" aria-controls="panel-6-2" tabindex="-1">Как выбрать</button>
+                  <button class="tabs__btn" id="tab-6-3" type="button" role="tab" aria-selected="false" aria-controls="panel-6-3" tabindex="-1">Тепло и питание</button>
+                </div>
+                <div class="tabs__panel" id="panel-6-1" role="tabpanel" aria-labelledby="tab-6-1">
+                  <p>Ядра и потоки определяют параллелизм, кэш ускоряет доступ к данным, а TDP показывает, сколько тепла нужно отводить.</p>
+                </div>
+                <div class="tabs__panel" id="panel-6-2" role="tabpanel" aria-labelledby="tab-6-2" hidden>
+                  <p>Сначала выбирают платформу (сокет), затем баланс ядер, частоты и цены. Для игр важнее частота и IPC, для рендеринга — количество ядер.</p>
+                </div>
+                <div class="tabs__panel" id="panel-6-3" role="tabpanel" aria-labelledby="tab-6-3" hidden>
+                  <p>Мощный CPU требует качественного VRM на плате, достаточного питания и кулера. Перегрев приводит к троттлингу и потере производительности.</p>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>ядро</li><li>поток</li><li>IPC</li><li>кэш</li><li>TDP</li><li>техпроцесс</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://www.intel.com/content/www/us/en/ark.html" target="_blank" rel="noopener">Intel ARK — спецификации процессоров</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: процессор Intel Core i7-12700K">
+                <img src="media/img/t06.jpg" alt="Процессор Intel Core i7-12700K: контакты и теплораспределительная крышка" width="1920" height="1260" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Intel_CPU_Core_i7_12700K_Alder_Lake_perspective.jpg" target="_blank" rel="noopener">Eric Gaba (Sting)</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-7" data-topic="7" data-category="hardware" aria-labelledby="h-tema-7">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">07</span>
+            <h2 id="h-tema-7">Оперативная память и накопители данных (HDD, SSD, NVMe)</h2>
+            <button class="like" type="button" data-like="7" aria-pressed="false" aria-label="Поставить лайк теме 7">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="7">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Оперативная память (RAM) хранит данные работающих программ и очищается при выключении. Современные системы используют DDR4 или DDR5, а объём и двухканальный режим напрямую влияют на отзывчивость.</p>
+              <p>Накопители делятся на жёсткие диски HDD (большой объём, механика), SATA-SSD (до ~550 МБ/с) и NVMe-SSD (PCIe, тысячи МБ/с). Для системы обычно выбирают NVMe, для архива — HDD или внешний диск.</p>
+              <div class="tabs" data-tabs>
+                <div class="tabs__nav" role="tablist" aria-label="Типы накопителей">
+                  <button class="tabs__btn is-active" id="tab-7-1" type="button" role="tab" aria-selected="true" aria-controls="panel-7-1">HDD</button>
+                  <button class="tabs__btn" id="tab-7-2" type="button" role="tab" aria-selected="false" aria-controls="panel-7-2" tabindex="-1">SATA-SSD</button>
+                  <button class="tabs__btn" id="tab-7-3" type="button" role="tab" aria-selected="false" aria-controls="panel-7-3" tabindex="-1">NVMe</button>
+                </div>
+                <div class="tabs__panel" id="panel-7-1" role="tabpanel" aria-labelledby="tab-7-1">
+                  <p>Магнитные пластины и головки: дешёвый объём, но механика чувствительна к ударам. Проверяйте SMART и не переносите включённый диск.</p>
+                </div>
+                <div class="tabs__panel" id="panel-7-2" role="tabpanel" aria-labelledby="tab-7-2" hidden>
+                  <p>SSD в корпусе 2,5″ с интерфейсом SATA: совместим почти с любым ПК, скорость ограничена интерфейсом.</p>
+                </div>
+                <div class="tabs__panel" id="panel-7-3" role="tabpanel" aria-labelledby="tab-7-3" hidden>
+                  <p>NVMe-накопитель в слоте M.2 подключается к PCIe: максимальная скорость, но нужен радиатор и поддержка со стороны платы.</p>
+                </div>
+              </div>
+              <div class="video">
+                <video controls preload="metadata" width="1280" height="720">
+                  <source src="media/video/hdd-stock.webm" type="video/webm">
+                  Ваш браузер не поддерживает видео. <a href="media/video/hdd-stock.webm">Скачать ролик</a>.
+                </video>
+              </div>
+              <p class="media-note">Видео: Jeffrey Beach / Wikimedia Commons, CC BY 3.0. <a href="https://commons.wikimedia.org/wiki/File:Computer_Hard_Drive_-_(Free_to_Use_HD_Stock_Video_Footage).webm" target="_blank" rel="noopener">Источник</a>. Локальный файл, интернет не нужен.</p>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>DDR4 / DDR5</li><li>двухканальный режим</li><li>HDD</li><li>SATA</li><li>NVMe</li><li>SMART</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://www.jedec.org/standards-documents/docs/jesd79-5" target="_blank" rel="noopener">JEDEC — стандарт DDR5</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: две планки оперативной памяти DDR4">
+                <img src="media/img/t07.jpg" alt="Две планки оперативной памяти DDR4 Corsair" width="1920" height="1440" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:2*8Go_DDR4_Corsair_-_2018-05-08.jpg" target="_blank" rel="noopener">Bretwa</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-8" data-topic="8" data-category="hardware" aria-labelledby="h-tema-8">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">08</span>
+            <h2 id="h-tema-8">Блок питания и периферийные устройства</h2>
+            <button class="like" type="button" data-like="8" aria-pressed="false" aria-label="Поставить лайк теме 8">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="8">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Блок питания преобразует сетевое напряжение в стабильные 12/5/3,3 В и должен покрывать пиковое потребление системы. Важны мощность с запасом, сертификат 80 PLUS, качество компонентов, модульные кабели и защиты (OVP, OCP, SCP).</p>
+              <p>Периферийные устройства — клавиатура, мышь, монитор, принтер, веб-камера — подключаются по USB, Bluetooth, HDMI/DisplayPort. Им нужны драйверы и достаточное питание, особенно для внешних дисков и USB-хабов.</p>
+              <div class="tabs" data-tabs>
+                <div class="tabs__nav" role="tablist" aria-label="Блок питания и периферия">
+                  <button class="tabs__btn is-active" id="tab-8-1" type="button" role="tab" aria-selected="true" aria-controls="panel-8-1">Блок питания</button>
+                  <button class="tabs__btn" id="tab-8-2" type="button" role="tab" aria-selected="false" aria-controls="panel-8-2" tabindex="-1">Периферия</button>
+                </div>
+                <div class="tabs__panel" id="panel-8-1" role="tabpanel" aria-labelledby="tab-8-1">
+                  <p>Считайте мощность по видеокарте и процессору, добавляйте 20–30 % запаса. Не используйте дешёвые БП с завышенными цифрами на наклейке.</p>
+                </div>
+                <div class="tabs__panel" id="panel-8-2" role="tabpanel" aria-labelledby="tab-8-2" hidden>
+                  <p>Для офиса достаточно проводной мыши и клавиатуры, для дома удобны беспроводные комплекты. Монитор подключайте к дискретной видеокарте, а не к плате.</p>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>80 PLUS</li><li>модульность</li><li>12VHPWR</li><li>USB</li><li>Bluetooth</li><li>ИБП</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://www.clearesult.com/80plus" target="_blank" rel="noopener">80 PLUS — сертификация блоков питания</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: модульный блок питания ATX">
+                <img src="media/img/t08.jpg" alt="Модульный блок питания ATX с отстегнутыми кабелями" width="1920" height="1371" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Full_modular_ATX_power_supply_unit.jpg" target="_blank" rel="noopener">Project Kei</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-9" data-topic="9" data-category="hardware" aria-labelledby="h-tema-9">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">09</span>
+            <h2 id="h-tema-9">Средства охлаждения и их обслуживание</h2>
+            <button class="like" type="button" data-like="9" aria-pressed="false" aria-label="Поставить лайк теме 9">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="9">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Охлаждение отводит тепло от процессора, видеокарты и корпуса. Воздушные кулеры используют радиатор и вентилятор, жидкостные СЖО — помпу, радиатор и трубки; термопаста обеспечивает контакт между кристаллом и подошвой кулера.</p>
+              <p>Обслуживание включает очистку радиаторов от пыли, замену термопасты, проверку креплений и балансировку вентиляторов. Перегрев приводит к троттлингу, нестабильности и сокращению срока службы.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-9-1" type="button" aria-expanded="false" aria-controls="acc-9-1">1. Обесточьте ПК<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-9-1" role="region" aria-labelledby="accbtn-9-1" hidden><p>Выключите питание, отключите кабель и снимите статический заряд, коснувшись заземлённого металла.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-9-2" type="button" aria-expanded="false" aria-controls="acc-9-2">2. Удалите пыль<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-9-2" role="region" aria-labelledby="accbtn-9-2" hidden><p>Используйте сжатый воздух и мягкую кисть; вентиляторы придерживайте, чтобы они не раскручивались.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-9-3" type="button" aria-expanded="false" aria-controls="acc-9-3">3. Замените термопасту<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-9-3" role="region" aria-labelledby="accbtn-9-3" hidden><p>Снимите кулер, очистите подошву и крышку процессора, нанесите небольшое количество пасты и равномерно прижмите.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-9-4" type="button" aria-expanded="false" aria-controls="acc-9-4">4. Проверьте результат<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-9-4" role="region" aria-labelledby="accbtn-9-4" hidden><p>Запустите мониторинг температур и стресс-тест: температуры должны быть ниже порога троттлинга.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>радиатор</li><li>тепловые трубки</li><li>СЖО</li><li>термопаста</li><li>троттлинг</li><li>воздушный поток</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://ru.wikipedia.org/wiki/Система_охлаждения_компьютера" target="_blank" rel="noopener">Wikipedia — «Система охлаждения компьютера»</a></p>
+            </div>
+            <div class="carousel" data-carousel role="group" aria-roledescription="карусель" aria-label="Охлаждение: кулер и запылённый вентилятор">
+              <div class="carousel__viewport">
+                <figure class="carousel__slide">
+                  <img src="media/img/t09.jpg" alt="Башенный кулер Cooler Master Hyper 212 EVO с вентилятором" width="1319" height="1500" loading="lazy" decoding="async">
+                  <figcaption>Кулер: <a href="https://commons.wikimedia.org/wiki/File:Cooler_Master_Hyper_212_EVO_-_CPU_Cooler_with_120mm_PWM_Fan_(RR-212E-20PK-R2).jpg" target="_blank" rel="noopener">osman gucel</a> / Wikimedia Commons, CC BY 2.0</figcaption>
+                </figure>
+                <figure class="carousel__slide" hidden>
+                  <img src="media/img/t09-dust.jpg" alt="Сильно запылённый вентилятор системы охлаждения" width="1920" height="1547" loading="lazy" decoding="async">
+                  <figcaption>Последствия редкой чистки: <a href="https://commons.wikimedia.org/wiki/File:Dusty_computer_cooling_fan.JPG" target="_blank" rel="noopener">McZusatz</a> / Wikimedia Commons, CC BY-SA 3.0</figcaption>
+                </figure>
+              </div>
+              <div class="carousel__controls">
+                <button class="carousel__btn" type="button" data-prev aria-label="Предыдущий слайд">←</button>
+                <div class="carousel__dots" role="group" aria-label="Слайды охлаждения">
+                  <button class="carousel__dot is-active" type="button" aria-current="true" aria-label="Слайд 1"></button>
+                  <button class="carousel__dot" type="button" aria-current="false" aria-label="Слайд 2"></button>
+                </div>
+                <button class="carousel__btn" type="button" data-next aria-label="Следующий слайд">→</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-10" data-topic="10" data-category="hardware" aria-labelledby="h-tema-10">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">10</span>
+            <h2 id="h-tema-10">Жизненный цикл компьютера и его сопровождение</h2>
+            <button class="like" type="button" data-like="10" aria-pressed="false" aria-label="Поставить лайк теме 10">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="10">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Жизненный цикл компьютера включает планирование и закупку, внедрение, эксплуатацию с обслуживанием, модернизацию и вывод из эксплуатации. На этапе эксплуатации важны профилактика, обновления, резервные копии и мониторинг.</p>
+              <p>При устаревании оценивают целесообразность апгрейда: иногда дешевле заменить платформу, чем менять процессор и память. Утилизация должна быть безопасной: данные уничтожают, а электронику сдают в специализированные пункты приёма.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-10-1" type="button" aria-expanded="false" aria-controls="acc-10-1">Планирование и закупка<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-10-1" role="region" aria-labelledby="accbtn-10-1" hidden><p>Определите задачи, бюджет, требования к производительности и совместимости.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-10-2" type="button" aria-expanded="false" aria-controls="acc-10-2">Эксплуатация<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-10-2" role="region" aria-labelledby="accbtn-10-2" hidden><p>Обновления, антивирус, резервные копии, чистка от пыли и контроль температур.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-10-3" type="button" aria-expanded="false" aria-controls="acc-10-3">Модернизация<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-10-3" role="region" aria-labelledby="accbtn-10-3" hidden><p>Апгрейд накопителя, памяти или видеокарты продлевает жизнь системе, если платформа это поддерживает.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-10-4" type="button" aria-expanded="false" aria-controls="acc-10-4">Вывод и утилизация<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-10-4" role="region" aria-labelledby="accbtn-10-4" hidden><p>Уничтожьте данные, снимите аккумуляторы и передайте технику в пункт приёма электроники.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>жизненный цикл</li><li>сопровождение</li><li>модернизация</li><li>утилизация</li><li>электронный мусор</li><li>уничтожение данных</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://ru.wikipedia.org/wiki/Электронный_мусор" target="_blank" rel="noopener">Wikipedia — «Электронный мусор»</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: электронные платы на утилизации">
+                <img src="media/img/t10.jpg" alt="Крупный план электронных плат и разъёмов на переработке" width="1920" height="2550" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Electronic_junk_separation_in_view_of_recycling_2.jpg" target="_blank" rel="noopener">Syced</a> / Wikimedia Commons, CC0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-11" data-topic="11" data-category="hardware" aria-labelledby="h-tema-11">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">11</span>
+            <h2 id="h-tema-11">Сборка и разборка системного блока</h2>
+            <button class="like" type="button" data-like="11" aria-pressed="false" aria-label="Поставить лайк теме 11">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="11">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Сборка начинается с подготовки рабочего места, антистатических мер и проверки совместимости компонентов. Сначала устанавливают процессор, память и M.2 на материнскую плату, затем крепят плату в корпус, подключают питание, видеокарту и кабели, после чего выполняют первый запуск и настройку BIOS/UEFI.</p>
+              <p>Разборка выполняется в обратном порядке с аккуратным обращением с защёлками и разъёмами. Перед первым включением проверьте, что все кабели питания и вентиляторы подключены, а стойки корпуса не замыкают плату.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-11-1" type="button" aria-expanded="false" aria-controls="acc-11-1">Подготовка<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-11-1" role="region" aria-labelledby="accbtn-11-1" hidden><p>Инструменты, антистатический браслет, инструкции к плате и корпусу, проверка комплектности.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-11-2" type="button" aria-expanded="false" aria-controls="acc-11-2">Процессор, память, M.2<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-11-2" role="region" aria-labelledby="accbtn-11-2" hidden><p>Устанавливайте CPU строго по ключам, память — до щелчка, M.2 — под углом и фиксируйте винтом.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-11-3" type="button" aria-expanded="false" aria-controls="acc-11-3">Корпус и питание<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-11-3" role="region" aria-labelledby="accbtn-11-3" hidden><p>Закрепите плату на стойках, подключите 24-pin, EPS для CPU, кабели корпуса и вентиляторы.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-11-4" type="button" aria-expanded="false" aria-controls="acc-11-4">Первый запуск<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-11-4" role="region" aria-labelledby="accbtn-11-4" hidden><p>Войдите в BIOS/UEFI, проверьте температуры, порядок загрузки и включите нужные режимы.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>антистатика</li><li>сокет</li><li>стойки корпуса</li><li>24-pin</li><li>EPS</li><li>первый запуск</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://ru.wikipedia.org/wiki/Персональный_компьютер" target="_blank" rel="noopener">Wikipedia — «Персональный компьютер»</a></p>
+            </div>
+            <div class="carousel" data-carousel role="group" aria-roledescription="карусель" aria-label="Компоненты сборки: корпус, плата, видеокарта, блок питания">
+              <div class="carousel__viewport">
+                <figure class="carousel__slide">
+                  <img src="media/img/t04.jpg" alt="Открытый корпус компьютера" width="1920" height="1440" loading="lazy" decoding="async">
+                  <figcaption>Корпус: <a href="https://commons.wikimedia.org/wiki/File:ATX_computer_case_-_left_-_2018-05-18.jpg" target="_blank" rel="noopener">Bretwa</a>, CC BY-SA 4.0</figcaption>
+                </figure>
+                <figure class="carousel__slide" hidden>
+                  <img src="media/img/t05.jpg" alt="Материнская плата" width="1920" height="2091" loading="lazy" decoding="async">
+                  <figcaption>Плата: <a href="https://commons.wikimedia.org/wiki/File:2023_P%C5%82yta_g%C5%82%C3%B3wna_ASRock_A320M-DVS.jpg" target="_blank" rel="noopener">Jacek Halicki</a>, CC BY-SA 4.0</figcaption>
+                </figure>
+                <figure class="carousel__slide" hidden>
+                  <img src="media/img/t15.jpg" alt="Видеокарта MSI GeForce RTX 2080" width="1920" height="1178" loading="lazy" decoding="async">
+                  <figcaption>Видеокарта: <a href="https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(3).jpg" target="_blank" rel="noopener">Jacek Halicki</a>, CC BY-SA 4.0</figcaption>
+                </figure>
+                <figure class="carousel__slide" hidden>
+                  <img src="media/img/t08.jpg" alt="Модульный блок питания" width="1920" height="1371" loading="lazy" decoding="async">
+                  <figcaption>Питание: <a href="https://commons.wikimedia.org/wiki/File:Full_modular_ATX_power_supply_unit.jpg" target="_blank" rel="noopener">Project Kei</a>, CC BY-SA 4.0</figcaption>
+                </figure>
+              </div>
+              <div class="carousel__controls">
+                <button class="carousel__btn" type="button" data-prev aria-label="Предыдущий слайд">←</button>
+                <div class="carousel__dots" role="group" aria-label="Слайды сборки">
+                  <button class="carousel__dot is-active" type="button" aria-current="true" aria-label="Слайд 1"></button>
+                  <button class="carousel__dot" type="button" aria-current="false" aria-label="Слайд 2"></button>
+                  <button class="carousel__dot" type="button" aria-current="false" aria-label="Слайд 3"></button>
+                  <button class="carousel__dot" type="button" aria-current="false" aria-label="Слайд 4"></button>
+                </div>
+                <button class="carousel__btn" type="button" data-next aria-label="Следующий слайд">→</button>
+              </div>
+            </div>
+            <div class="video-block">
+              <div class="video">
+                <video controls preload="metadata" width="854" height="480">
+                  <source src="media/video/pc-assembly.webm" type="video/webm">
+                  Ваш браузер не поддерживает видео. <a href="media/video/pc-assembly.webm">Скачать ролик</a>.
+                </video>
+              </div>
+              <p class="media-note">Видео: INVADER PC / Wikimedia Commons, CC BY 3.0. <a href="https://commons.wikimedia.org/wiki/File:A_Guide_On_HOW_TO_SETUP_YOUR_PC_-_INVADERPC.webm" target="_blank" rel="noopener">Источник</a>. Локальный файл, интернет не нужен.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-12" data-topic="12" data-category="hardware" aria-labelledby="h-tema-12">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">12</span>
+            <h2 id="h-tema-12">Аппаратное обеспечение ПК: основные устройства и обслуживание</h2>
+            <button class="like" type="button" data-like="12" aria-pressed="false" aria-label="Поставить лайк теме 12">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="12">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Обслуживание аппаратной части — это регулярная профилактика: очистка от пыли, проверка температур и вентиляторов, контроль креплений и кабелей, замена термопасты и батарейки CMOS. Полезно осматривать плату на вздутые конденсаторы, окисленные контакты и повреждённые разъёмы.</p>
+              <p>Периодичность зависит от условий: в пыльных помещениях чистку проводят чаще. Все работы выполняют на выключенном и обесточенном ПК, а результаты записывают в журнал обслуживания.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-12-1" type="button" aria-expanded="false" aria-controls="acc-12-1">Пыль и вентиляторы<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-12-1" role="region" aria-labelledby="accbtn-12-1" hidden><p>Продувайте радиаторы и корпус сжатым воздухом, проверяйте лёгкость вращения вентиляторов.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-12-2" type="button" aria-expanded="false" aria-controls="acc-12-2">Температуры и крепления<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-12-2" role="region" aria-labelledby="accbtn-12-2" hidden><p>Следите за температурами CPU/GPU и надёжностью крепления кулера, блока питания и накопителей.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-12-3" type="button" aria-expanded="false" aria-controls="acc-12-3">Контакты и кабели<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-12-3" role="region" aria-labelledby="accbtn-12-3" hidden><p>Проверьте плотность подключения питания и данных, отсутствие перегибов и следов перегрева.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-12-4" type="button" aria-expanded="false" aria-controls="acc-12-4">Термопаста и батарейка<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-12-4" role="region" aria-labelledby="accbtn-12-4" hidden><p>Меняйте термопасту при росте температур, батарейку CMOS — при сбросе времени и настроек BIOS.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>профилактика</li><li>сжатый воздух</li><li>термопаста</li><li>CMOS</li><li>конденсаторы</li><li>журнал обслуживания</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://ru.wikipedia.org/wiki/Техническое_обслуживание" target="_blank" rel="noopener">Wikipedia — «Техническое обслуживание»</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: очистка компьютера от пыли">
+                <img src="media/img/t12.jpg" alt="Специалист очищает компьютер от пыли кистью" width="1920" height="1277" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: U.S. Navy, Joshua C. Kinter / Wikimedia Commons, Public domain</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-13" data-topic="13" data-category="software" aria-labelledby="h-tema-13">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">13</span>
+            <h2 id="h-tema-13">Понятие программного обеспечения: системное и прикладное</h2>
+            <button class="like" type="button" data-like="13" aria-pressed="false" aria-label="Поставить лайк теме 13">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="13">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Программное обеспечение (software) — совокупность программ и данных, управляющих работой компьютера. Его делят на системное (ОС, драйверы, утилиты), прикладное (офис, браузеры, редакторы, игры) и инструментальное (среды разработки, компиляторы, отладчики).</p>
+              <p>Системное ПО создаёт среду для остальных программ, прикладное решает задачи пользователя, инструментальное служит для создания нового ПО. Такое разделение помогает объяснять, зачем нужна каждая программа в системе.</p>
+              <div class="tabs" data-tabs>
+                <div class="tabs__nav" role="tablist" aria-label="Виды программного обеспечения">
+                  <button class="tabs__btn is-active" id="tab-13-1" type="button" role="tab" aria-selected="true" aria-controls="panel-13-1">Системное</button>
+                  <button class="tabs__btn" id="tab-13-2" type="button" role="tab" aria-selected="false" aria-controls="panel-13-2" tabindex="-1">Прикладное</button>
+                  <button class="tabs__btn" id="tab-13-3" type="button" role="tab" aria-selected="false" aria-controls="panel-13-3" tabindex="-1">Инструментальное</button>
+                </div>
+                <div class="tabs__panel" id="panel-13-1" role="tabpanel" aria-labelledby="tab-13-1">
+                  <p>Операционные системы, драйверы, файловые менеджеры, утилиты обслуживания. Обеспечивает запуск и стабильность системы.</p>
+                </div>
+                <div class="tabs__panel" id="panel-13-2" role="tabpanel" aria-labelledby="tab-13-2" hidden>
+                  <p>Текстовые и графические редакторы, таблицы, браузеры, мультимедиа, игры. Решает пользовательские задачи.</p>
+                </div>
+                <div class="tabs__panel" id="panel-13-3" role="tabpanel" aria-labelledby="tab-13-3" hidden>
+                  <p>Языки программирования, компиляторы, среды разработки, системы контроля версий. Служит для разработки ПО.</p>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>системное ПО</li><li>прикладное ПО</li><li>инструментальное ПО</li><li>утилита</li><li>лицензия</li><li>open source</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://ru.wikipedia.org/wiki/Программное_обеспечение" target="_blank" rel="noopener">Wikipedia — «Программное обеспечение»</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: ноутбук с исходным кодом на экране">
+                <img src="media/img/t13.jpg" alt="Экран ноутбука с программным кодом в редакторе" width="1920" height="1280" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Laptop_Programmcode.jpg" target="_blank" rel="noopener">Negative Space</a> / Wikimedia Commons, CC0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-14" data-topic="14" data-category="software" aria-labelledby="h-tema-14">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">14</span>
+            <h2 id="h-tema-14">Функции и роль операционной системы</h2>
+            <button class="like" type="button" data-like="14" aria-pressed="false" aria-label="Поставить лайк теме 14">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="14">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Операционная система управляет ресурсами компьютера: процессорным временем, памятью, устройствами и файлами. Она предоставляет интерфейс пользователю, запускает приложения, распределяет права и обеспечивает многозадачность.</p>
+              <p>Основные семейства — Windows, Linux, macOS. Серверные и встраиваемые ОС отличаются требованиями к надёжности, управлению и обновлениям. Выбор ОС зависит от задач, совместимости ПО и опыта пользователя.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-14-1" type="button" aria-expanded="false" aria-controls="acc-14-1">Управление процессами<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-14-1" role="region" aria-labelledby="accbtn-14-1" hidden><p>Планировщик распределяет процессорное время между программами и потоками.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-14-2" type="button" aria-expanded="false" aria-controls="acc-14-2">Управление памятью<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-14-2" role="region" aria-labelledby="accbtn-14-2" hidden><p>Распределяет оперативную память, использует файл подкачки и виртуальную память.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-14-3" type="button" aria-expanded="false" aria-controls="acc-14-3">Файловая система<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-14-3" role="region" aria-labelledby="accbtn-14-3" hidden><p>Организует хранение файлов и папок, права доступа и журналирование изменений.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-14-4" type="button" aria-expanded="false" aria-controls="acc-14-4">Драйверы и устройства<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-14-4" role="region" aria-labelledby="accbtn-14-4" hidden><p>ОС загружает драйверы и предоставляет программам единый доступ к оборудованию.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-14-5" type="button" aria-expanded="false" aria-controls="acc-14-5">Пользовательский интерфейс<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-14-5" role="region" aria-labelledby="accbtn-14-5" hidden><p>Графическая оболочка или командная строка — способ взаимодействия с системой.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>Windows</li><li>Linux</li><li>macOS</li><li>ядро</li><li>файловая система</li><li>многозадачность</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/windows/" target="_blank" rel="noopener">Microsoft Learn — документация Windows</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: ноутбук с Ubuntu">
+                <img src="media/img/t14.jpg" alt="Ноутбук с открытым рабочим столом Ubuntu Linux" width="1920" height="1440" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Ubuntu_laptop.jpg" target="_blank" rel="noopener">Simon Law</a> / Wikimedia Commons, CC BY-SA 2.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-15" data-topic="15" data-category="software" aria-labelledby="h-tema-15">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">15</span>
+            <h2 id="h-tema-15">Драйверы и служебные программы</h2>
+            <button class="like" type="button" data-like="15" aria-pressed="false" aria-label="Поставить лайк теме 15">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="15">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Драйвер — программа, которая объясняет операционной системе, как работать с конкретным устройством. Без драйвера видеокарта не выдаёт полную производительность, принтер не печатает, а звуковая карта может молчать.</p>
+              <p>Драйверы устанавливают с сайта производителя устройства, через центр обновлений или автоматически. Перед обновлением видеодрайвера лучше создать точку восстановления, а после установки — перезагрузить систему и проверить журналы на ошибки.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-15-1" type="button" aria-expanded="false" aria-controls="acc-15-1">Определите устройство<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-15-1" role="region" aria-labelledby="accbtn-15-1" hidden><p>Посмотрите модель в диспетчере устройств или на наклейке; для ноутбука уточните точную ревизию.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-15-2" type="button" aria-expanded="false" aria-controls="acc-15-2">Скачайте с официального сайта<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-15-2" role="region" aria-labelledby="accbtn-15-2" hidden><p>Избегайте сторонних сборок драйверов: они могут содержать рекламу и вредоносный код.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-15-3" type="button" aria-expanded="false" aria-controls="acc-15-3">Установите и перезагрузите<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-15-3" role="region" aria-labelledby="accbtn-15-3" hidden><p>Закройте лишние программы, выполните установщик от имени администратора и перезагрузитесь.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-15-4" type="button" aria-expanded="false" aria-controls="acc-15-4">Проверьте работу<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-15-4" role="region" aria-labelledby="accbtn-15-4" hidden><p>Убедитесь, что устройство определяется без ошибок, а в журнале событий нет критических записей.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>драйвер</li><li>диспетчер устройств</li><li>Plug and Play</li><li>точка восстановления</li><li>журнал событий</li><li>WHQL</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/windows-hardware/drivers/" target="_blank" rel="noopener">Microsoft Learn — драйверы Windows</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: видеокарта MSI GeForce RTX 2080">
+                <img src="media/img/t15.jpg" alt="Видеокарта MSI GeForce RTX 2080 Gaming X Trio с тремя вентиляторами" width="1920" height="1178" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:2023_MSI_GeForce_RTX_2080_Gaming_X_Trio_(3).jpg" target="_blank" rel="noopener">Jacek Halicki</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-16" data-topic="16" data-category="software" aria-labelledby="h-tema-16">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">16</span>
+            <h2 id="h-tema-16">Утилиты для диагностики компьютера</h2>
+            <button class="like" type="button" data-like="16" aria-pressed="false" aria-label="Поставить лайк теме 16">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="16">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Утилиты диагностики показывают состояние «железа» и системы: температуры, напряжения, SMART накопителей, занятость памяти, ошибки в журналах. Они помогают найти причину зависаний, перегрева или падения скорости до того, как неисправность станет критической.</p>
+              <p>Для мониторинга используют HWiNFO, для проверки стабильности — стресс-тесты, для дисков — CrystalDiskInfo, для памяти — MemTest. Важно читать показания в динамике, а не по одному снимку.</p>
+              <div class="tabs" data-tabs>
+                <div class="tabs__nav" role="tablist" aria-label="Категории утилит">
+                  <button class="tabs__btn is-active" id="tab-16-1" type="button" role="tab" aria-selected="true" aria-controls="panel-16-1">Мониторинг</button>
+                  <button class="tabs__btn" id="tab-16-2" type="button" role="tab" aria-selected="false" aria-controls="panel-16-2" tabindex="-1">Тесты</button>
+                  <button class="tabs__btn" id="tab-16-3" type="button" role="tab" aria-selected="false" aria-controls="panel-16-3" tabindex="-1">Диски</button>
+                </div>
+                <div class="tabs__panel" id="panel-16-1" role="tabpanel" aria-labelledby="tab-16-1">
+                  <p>HWiNFO, MSI Afterburner, монитор ресурсов Windows: температуры, частоты, загрузка, напряжения.</p>
+                </div>
+                <div class="tabs__panel" id="panel-16-2" role="tabpanel" aria-labelledby="tab-16-2" hidden>
+                  <p>Стресс-тесты CPU/GPU и MemTest86 проверяют стабильность и выявляют ошибки памяти.</p>
+                </div>
+                <div class="tabs__panel" id="panel-16-3" role="tabpanel" aria-labelledby="tab-16-3" hidden>
+                  <p>CrystalDiskInfo и SMART показывают переназначенные секторы, температуру и остаток ресурса SSD.</p>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>SMART</li><li>стресс-тест</li><li>журнал событий</li><li>температура</li><li>MemTest</li><li>бенчмарк</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/sysinternals/" target="_blank" rel="noopener">Microsoft Learn — Sysinternals</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: точки пайки USB-порта на плате ноутбука">
+                <img src="media/img/t16.jpg" alt="Крупный план точек пайки USB-порта на материнской плате ноутбука" width="1920" height="1277" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:USB_port_solder_points_on_laptop_motherboard.JPG" target="_blank" rel="noopener">Disk Depot Ltd.</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-17" data-topic="17" data-category="software" aria-labelledby="h-tema-17">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">17</span>
+            <h2 id="h-tema-17">Средства мониторинга температуры и производительности</h2>
+            <button class="like" type="button" data-like="17" aria-pressed="false" aria-label="Поставить лайк теме 17">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="17">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Информационные утилиты читают данные датчиков и описывают конфигурацию ПК: модель процессора и платы, объём и частоту памяти, версию BIOS, температуры и напряжения. Это первый шаг диагностики и подбора апгрейда.</p>
+              <p>CPU-Z удобен для проверки памяти и процессора, HWiNFO — для подробного мониторинга и логов, AIDA64 — для комплексных отчётов и тестов. Показания датчиков стоит сверять с несколькими программами.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-17-1" type="button" aria-expanded="false" aria-controls="acc-17-1">CPU-Z<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-17-1" role="region" aria-labelledby="accbtn-17-1" hidden><p>Показывает процессор, плату, память и SPD-профили, помогает проверить двухканальный режим.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-17-2" type="button" aria-expanded="false" aria-controls="acc-17-2">HWiNFO<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-17-2" role="region" aria-labelledby="accbtn-17-2" hidden><p>Подробные сенсоры, графики и запись логов: удобно искать перегрев и просадки частот.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-17-3" type="button" aria-expanded="false" aria-controls="acc-17-3">AIDA64<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-17-3" role="region" aria-labelledby="accbtn-17-3" hidden><p>Отчёты о системе, тесты памяти и стабильности, мониторинг датчиков.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-17-4" type="button" aria-expanded="false" aria-controls="acc-17-4">Как читать данные<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-17-4" role="region" aria-labelledby="accbtn-17-4" hidden><p>Смотрите тренды под нагрузкой: резкий рост температур и троттлинг — повод для чистки и замены термопасты.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>датчик</li><li>SPD</li><li>BIOS</li><li>лог</li><li>троттлинг</li><li>отчёт о системе</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://www.hwinfo.com/" target="_blank" rel="noopener">HWiNFO — официальный сайт</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить снимок тепловизора">
+                <img src="media/img/t17.png" alt="Термограмма платы: тепловизор Fluke TiR показывает нагрев компонентов" width="1200" height="1047" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Термограмма: <a href="https://commons.wikimedia.org/wiki/File:TERMOKAMERA_FLUKE_TiR.png" target="_blank" rel="noopener">Radim.vesely</a> / Wikimedia Commons, CC BY-SA 3.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-18" data-topic="18" data-category="software" aria-labelledby="h-tema-18">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">18</span>
+            <h2 id="h-tema-18">Антивирусные программы и средства защиты</h2>
+            <button class="like" type="button" data-like="18" aria-pressed="false" aria-label="Поставить лайк теме 18">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="18">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Защита информации строится на нескольких уровнях: антивирус и регулярные обновления, брандмауэр, сложные пароли и двухфакторная аутентификация, резервные копии и осторожность при работе с вложениями и ссылками.</p>
+              <p>Встроенный Microsoft Defender закрывает базовые потребности, дополнительный антивирус выбирают по результатам независимых тестов. Важно не отключать защиту ради «ускорения» и не запускать неизвестные файлы от имени администратора.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-18-1" type="button" aria-expanded="false" aria-controls="acc-18-1">Антивирус<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-18-1" role="region" aria-labelledby="accbtn-18-1" hidden><p>Следите за актуальностью баз, выполняйте периодические полные проверки и карантин подозрительных файлов.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-18-2" type="button" aria-expanded="false" aria-controls="acc-18-2">Пароли и 2FA<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-18-2" role="region" aria-labelledby="accbtn-18-2" hidden><p>Используйте менеджер паролей, уникальные пароли и второй фактор для почты и важных сервисов.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-18-3" type="button" aria-expanded="false" aria-controls="acc-18-3">Фишинг<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-18-3" role="region" aria-labelledby="accbtn-18-3" hidden><p>Проверяйте адрес отправителя и ссылки, не открывайте неожиданные вложения, не вводите данные на подозрительных страницах.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-18-4" type="button" aria-expanded="false" aria-controls="acc-18-4">Шифрование и права<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-18-4" role="region" aria-labelledby="accbtn-18-4" hidden><p>Шифрование диска и минимальные права учётных записей ограничивают ущерб при потере устройства.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>антивирус</li><li>брандмауэр</li><li>2FA</li><li>фишинг</li><li>шифрование</li><li>права доступа</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/defender-endpoint/" target="_blank" rel="noopener">Microsoft Learn — Microsoft Defender</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: навесной замок на ноутбуке">
+                <img src="media/img/t18.jpg" alt="Навесной замок, лежащий на клавиатуре ноутбука" width="1920" height="1280" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Open_lock_on_laptop_(49919519837).jpg" target="_blank" rel="noopener">Yuri Samoilov</a> / Wikimedia Commons, CC BY 2.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-19" data-topic="19" data-category="software" aria-labelledby="h-tema-19">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">19</span>
+            <h2 id="h-tema-19">Архиваторы и менеджеры файлов</h2>
+            <button class="like" type="button" data-like="19" aria-pressed="false" aria-label="Поставить лайк теме 19">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="19">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Архиваторы сжимают файлы и объединяют их в один контейнер, экономя место и упрощая передачу. Популярные форматы — ZIP, 7z, RAR, TAR.GZ; степень сжатия зависит от типа данных: текст сжимается хорошо, фото и видео — слабо.</p>
+              <p>Архив можно защитить паролем, но для важных данных лучше использовать надёжное шифрование и не забывать пароль: восстановить его практически невозможно. Перед распаковкой чужих архивов проверяйте их антивирусом.</p>
+              <table class="table">
+                <caption>Популярные форматы архивов</caption>
+                <thead>
+                  <tr><th scope="col">Формат</th><th scope="col">Сжатие</th><th scope="col">Где встречается</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>ZIP</td><td>Среднее</td><td>Windows, документы, обмен</td></tr>
+                  <tr><td>7z</td><td>Высокое</td><td>7-Zip, архивы программ</td></tr>
+                  <tr><td>RAR</td><td>Высокое</td><td>Дистрибутивы, WinRAR</td></tr>
+                  <tr><td>TAR.GZ</td><td>Среднее</td><td>Linux, исходный код</td></tr>
+                  <tr><td>ISO</td><td>Без сжатия</td><td>Образы дисков и установочные носители</td></tr>
+                </tbody>
+              </table>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>архив</li><li>сжатие</li><li>ZIP</li><li>7z</li><li>пароль на архив</li><li>ISO-образ</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://www.7-zip.org/" target="_blank" rel="noopener">7-Zip — официальный сайт</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить скриншот файлового менеджера 7-Zip">
+                <img src="media/img/t19.jpg" alt="Файловый менеджер 7-Zip с открытым архивом" width="1200" height="626" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Скриншот: <a href="https://commons.wikimedia.org/wiki/File:7-zip_FileManager_En.jpg" target="_blank" rel="noopener">Igormclven</a> / Wikimedia Commons, LGPL</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-20" data-topic="20" data-category="software" aria-labelledby="h-tema-20">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">20</span>
+            <h2 id="h-tema-20">Программы для резервного копирования</h2>
+            <button class="like" type="button" data-like="20" aria-pressed="false" aria-label="Поставить лайк теме 20">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="20">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Резервная копия — единственная надёжная защита от потери данных при сбое диска, шифровальщике или случайном удалении. Работает правило 3-2-1: три копии, на двух типах носителей, одна из них — вне основного места.</p>
+              <p>Различают полное, дифференциальное и инкрементальное копирование, а также образы системы. Регулярно проверяйте восстановление: непротестированная копия не считается резервной.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-20-1" type="button" aria-expanded="false" aria-controls="acc-20-1">Правило 3-2-1<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-20-1" role="region" aria-labelledby="accbtn-20-1" hidden><p>Три копии данных, два разных носителя, одна копия вне дома или офиса.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-20-2" type="button" aria-expanded="false" aria-controls="acc-20-2">Типы копий<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-20-2" role="region" aria-labelledby="accbtn-20-2" hidden><p>Полная копия проста, инкрементальная быстрее, дифференциальная — компромисс по времени и объёму.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-20-3" type="button" aria-expanded="false" aria-controls="acc-20-3">Образ системы<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-20-3" role="region" aria-labelledby="accbtn-20-3" hidden><p>Образ позволяет восстановить систему целиком, включая настройки и программы, за один проход.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-20-4" type="button" aria-expanded="false" aria-controls="acc-20-4">Проверка восстановления<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-20-4" role="region" aria-labelledby="accbtn-20-4" hidden><p>Раз в несколько месяцев восстанавливайте отдельные файлы на тестовый носитель.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>3-2-1</li><li>полная копия</li><li>инкрементальная</li><li>образ системы</li><li>облако</li><li>восстановление</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://www.veeam.com/windows-endpoint-server-backup-free.html" target="_blank" rel="noopener">Veeam — резервное копирование</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: внешний жёсткий диск, подключённый к ноутбуку">
+                <img src="media/img/t20.jpg" alt="Внешний жёсткий диск WD Blue, подключённый к ноутбуку по USB-C" width="1920" height="1446" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:WD_Blue_Hard_Disk_Drive_connected_to_Laptop_via_USB-C.jpg" target="_blank" rel="noopener">Augkun-ane</a> / Wikimedia Commons, CC BY 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-21" data-topic="21" data-category="software" aria-labelledby="h-tema-21">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">21</span>
+            <h2 id="h-tema-21">Средства оптимизации работы операционной системы</h2>
+            <button class="like" type="button" data-like="21" aria-pressed="false" aria-label="Поставить лайк теме 21">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="21">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Оптимизация — это не «магические» чистильщики реестра, а наведение порядка: удаление ненужных программ, контроль автозагрузки, освобождение диска, обновление драйверов и проверка накопителя. Начните с анализа: что именно загружает процессор, память и диск.</p>
+              <p>В Windows полезны «Параметры → Приложения → Автозагрузка», «Хранилище», монитор ресурсов и средство очистки. Не отключайте системные службы наугад и не удаляйте файлы из папки Windows.</p>
+              <div class="tabs" data-tabs>
+                <div class="tabs__nav" role="tablist" aria-label="Направления оптимизации">
+                  <button class="tabs__btn is-active" id="tab-21-1" type="button" role="tab" aria-selected="true" aria-controls="panel-21-1">Автозагрузка</button>
+                  <button class="tabs__btn" id="tab-21-2" type="button" role="tab" aria-selected="false" aria-controls="panel-21-2" tabindex="-1">Диск</button>
+                  <button class="tabs__btn" id="tab-21-3" type="button" role="tab" aria-selected="false" aria-controls="panel-21-3" tabindex="-1">Службы</button>
+                </div>
+                <div class="tabs__panel" id="panel-21-1" role="tabpanel" aria-labelledby="tab-21-1">
+                  <p>Отключите лишние программы в автозагрузке и в планировщике задач. Оценивайте влияние по диспетчеру задач.</p>
+                </div>
+                <div class="tabs__panel" id="panel-21-2" role="tabpanel" aria-labelledby="tab-21-2" hidden>
+                  <p>Очистите временные файлы, корзину и кэш обновлений, включите «Контроль памяти» и проверьте SMART.</p>
+                </div>
+                <div class="tabs__panel" id="panel-21-3" role="tabpanel" aria-labelledby="tab-21-3" hidden>
+                  <p>Не отключайте службы без понимания последствий: это может нарушить работу обновлений, сети и безопасности.</p>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>автозагрузка</li><li>временные файлы</li><li>дефрагментация</li><li>TRIM</li><li>контроль памяти</li><li>монитор ресурсов</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://support.microsoft.com/ru-ru/windows" target="_blank" rel="noopener">Справка Microsoft — Windows</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: внутренняя часть корпуса с кабелями">
+                <img src="media/img/t21.jpg" alt="Внутренняя часть корпуса ПК: аккуратно уложенные кабели и компоненты" width="1600" height="1200" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Back_of_Be_Quiet_PC_Case_Interior.jpg" target="_blank" rel="noopener">Tim Sheerman-Chase</a> / Wikimedia Commons, CC BY 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-22" data-topic="22" data-category="software" aria-labelledby="h-tema-22">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">22</span>
+            <h2 id="h-tema-22">Подготовка компьютера к установке операционной системы</h2>
+            <button class="like" type="button" data-like="22" aria-pressed="false" aria-label="Поставить лайк теме 22">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="22">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Подготовка к установке ОС начинается задолго до запуска установщика: проверяют совместимость компонентов, сохраняют данные, уточняют лицензию и наличие драйверов, а также планируют разметку диска. Для Windows 11 важны 64-битный процессор, 4 ГБ памяти, 64 ГБ накопителя, UEFI и Secure Boot.</p>
+              <p>Затем готовят загрузочный носитель и настраивают BIOS/UEFI: порядок загрузки, режим накопителя, Secure Boot. Перед изменениями сохраните резервную копию важных файлов и запишите текущие параметры сети.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-22-1" type="button" aria-expanded="false" aria-controls="acc-22-1">Совместимость<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-22-1" role="region" aria-labelledby="accbtn-22-1" hidden><p>Сверьте требования ОС с процессором, памятью, диском и наличием TPM 2.0 для Windows 11.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-22-2" type="button" aria-expanded="false" aria-controls="acc-22-2">Данные и лицензия<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-22-2" role="region" aria-labelledby="accbtn-22-2" hidden><p>Сохраните файлы на внешний диск или в облако, проверьте ключ продукта или привязку учётной записи.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-22-3" type="button" aria-expanded="false" aria-controls="acc-22-3">Загрузочный носитель<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-22-3" role="region" aria-labelledby="accbtn-22-3" hidden><p>Подготовьте флешку от 8 ГБ и ISO с официального сайта. Запись уничтожит данные на носителе.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-22-4" type="button" aria-expanded="false" aria-controls="acc-22-4">BIOS/UEFI и драйверы<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-22-4" role="region" aria-labelledby="accbtn-22-4" hidden><p>Выставьте порядок загрузки и Secure Boot, заранее скачайте драйверы сети и чипсета.</p></div>
+                </div>
+              </div>
+              <div class="video">
+                <video controls preload="metadata" width="1280" height="720">
+                  <source src="media/video/usb-laptop.webm" type="video/webm">
+                  Ваш браузер не поддерживает видео. <a href="media/video/usb-laptop.webm">Скачать ролик</a>.
+                </video>
+              </div>
+              <p class="media-note">Видео: JOGOS Public Assets / Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:USB_Plugging_Into_Laptop.webm" target="_blank" rel="noopener">Источник</a>. Локальный файл.</p>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>совместимость</li><li>TPM 2.0</li><li>Secure Boot</li><li>ISO</li><li>резервная копия</li><li>лицензия</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://www.microsoft.com/ru-ru/software-download/windows11" target="_blank" rel="noopener">Microsoft — загрузка Windows 11</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: USB-флешка в ноутбуке">
+                <img src="media/img/t22.jpg" alt="USB-флешка, вставленная в порт ноутбука, крупным планом" width="1920" height="1282" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Usb_flash_drive_on_a_laptop_closeup.jpg" target="_blank" rel="noopener">Shixart1985</a> / Wikimedia Commons, CC BY 2.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-23" data-topic="23" data-category="os" aria-labelledby="h-tema-23">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">23</span>
+            <h2 id="h-tema-23">Установка Windows: этапы и особенности</h2>
+            <button class="like" type="button" data-like="23" aria-pressed="false" aria-label="Поставить лайк теме 23">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="23">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Установка Windows выполняется с загрузочного носителя и включает выбор языка и раскладки, ввод ключа, выбор редакции и диска, копирование файлов и первичную настройку OOBE. Чистая установка стирает данные, обновление сохраняет файлы и программы, но требует совместимости.</p>
+              <p>Особенности: для Windows 11 нужны UEFI, Secure Boot и TPM 2.0; при установке на NVMe-диск драйвер обычно не нужен, но редкие контроллеры требуют загрузки драйвера с флешки. Установщик сам создаёт служебные разделы, поэтому ручная разметка нужна не всегда.</p>
+              <div class="tabs" data-tabs>
+                <div class="tabs__nav" role="tablist" aria-label="Особенности установки Windows">
+                  <button class="tabs__btn is-active" id="tab-23-1" type="button" role="tab" aria-selected="true" aria-controls="panel-23-1">Чистая установка</button>
+                  <button class="tabs__btn" id="tab-23-2" type="button" role="tab" aria-selected="false" aria-controls="panel-23-2" tabindex="-1">Обновление</button>
+                  <button class="tabs__btn" id="tab-23-3" type="button" role="tab" aria-selected="false" aria-controls="panel-23-3" tabindex="-1">Разметка</button>
+                </div>
+                <div class="tabs__panel" id="panel-23-1" role="tabpanel" aria-labelledby="tab-23-1">
+                  <p>Загрузка с флешки, удаление старых разделов, установка «с нуля». Даёт максимально чистую систему, но требует резервной копии данных.</p>
+                </div>
+                <div class="tabs__panel" id="panel-23-2" role="tabpanel" aria-labelledby="tab-23-2" hidden>
+                  <p>Запуск установщика из работающей системы. Сохраняет файлы и программы, но может перенести старые ошибки и конфликты.</p>
+                </div>
+                <div class="tabs__panel" id="panel-23-3" role="tabpanel" aria-labelledby="tab-23-3" hidden>
+                  <p>Для UEFI используется GPT, для старых систем — MBR. Установщик создаёт разделы EFI, MSR и основной; вручную их лучше не трогать без опыта.</p>
+                </div>
+              </div>
+              <a class="video-link" href="https://www.youtube.com/watch?v=7mkq1RGlfHo" target="_blank" rel="noopener">
+                <img src="media/img/video-win11.jpg" alt="Обложка видео «Установка Windows за 10 минут»" width="480" height="360" loading="lazy" decoding="async">
+                <span class="video-link__play" aria-hidden="true"></span>
+                <span class="video-link__text"><strong>Установка Windows 11 за 10 минут</strong><span>Видео на YouTube · откроется в новой вкладке</span></span>
+              </a>
+              <p class="media-note">Видеоинструкция размещена на YouTube и не входит в архив: для просмотра требуется интернет.</p>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>OOBE</li><li>чистая установка</li><li>обновление</li><li>GPT</li><li>TPM 2.0</li><li>редакция Windows</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/windows-hardware/manufacture/desktop/windows-setup-automation-overview" target="_blank" rel="noopener">Microsoft Learn — автоматизация установки Windows</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить скриншот экрана установки Windows 11">
+                <img src="media/img/t23.png" alt="Экран первоначальной настройки Windows 11 в виртуальной машине" width="1024" height="768" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Скриншот: Microsoft / PantheraLeo1359531 / Wikimedia Commons, Public domain</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-24" data-topic="24" data-category="os" aria-labelledby="h-tema-24">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">24</span>
+            <h2 id="h-tema-24">Установка и настройка ОС</h2>
+            <button class="like" type="button" data-like="24" aria-pressed="false" aria-label="Поставить лайк теме 24">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="24">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>После установки ОС важно привести систему в рабочее состояние: настроить язык, время и раскладку, установить драйверы чипсета, сети и видеокарты, выполнить обновления и активировать лицензию. Проверьте, что все устройства определяются без ошибок.</p>
+              <p>Настройка включает параметры электропитания, политику обновлений, резервное копирование, учётные записи и базовую защиту. Для серверных и учебных машин дополнительно документируют конфигурацию и создают точку восстановления.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-24-1" type="button" aria-expanded="false" aria-controls="acc-24-1">Подготовка BIOS/UEFI<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-24-1" role="region" aria-labelledby="accbtn-24-1" hidden><p>Проверьте порядок загрузки, режим накопителя, Secure Boot и при необходимости обновите прошивку.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-24-2" type="button" aria-expanded="false" aria-controls="acc-24-2">Установка и первый вход<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-24-2" role="region" aria-labelledby="accbtn-24-2" hidden><p>Выберите редакцию, диск, создайте учётную запись и задайте пароль.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-24-3" type="button" aria-expanded="false" aria-controls="acc-24-3">Драйверы и обновления<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-24-3" role="region" aria-labelledby="accbtn-24-3" hidden><p>Установите драйверы чипсета, сети и GPU, затем проверьте обновления Windows и перезагрузитесь.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-24-4" type="button" aria-expanded="false" aria-controls="acc-24-4">Базовая настройка<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-24-4" role="region" aria-labelledby="accbtn-24-4" hidden><p>Настройте время, язык, электропитание, резервное копирование и защиту, создайте точку восстановления.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>драйвер чипсета</li><li>активация</li><li>обновление</li><li>электропитание</li><li>точка восстановления</li><li>конфигурация</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/windows/deployment/" target="_blank" rel="noopener">Microsoft Learn — развёртывание Windows</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: экран BIOS Setup">
+                <img src="media/img/t24.jpg" alt="Экран BIOS Setup на мониторе компьютера" width="1920" height="1280" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:BIOS_Setup_First_Time.jpg" target="_blank" rel="noopener">Paul Schultz</a> / Wikimedia Commons, CC BY 2.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-25" data-topic="25" data-category="os" aria-labelledby="h-tema-25">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">25</span>
+            <h2 id="h-tema-25">Настройка пользовательских учетных записей</h2>
+            <button class="like" type="button" data-like="25" aria-pressed="false" aria-label="Поставить лайк теме 25">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="25">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Учётная запись определяет, какие файлы и настройки доступны пользователю. Различают локальные учётные записи и аккаунты Microsoft, а по правам — администратора и обычного пользователя. Для повседневной работы лучше использовать стандартную учётную запись, а администратора — только для установки программ.</p>
+              <p>Дополнительно настраивают PIN и Windows Hello, семейные группы, пароли и восстановление доступа. Отдельные профили помогают разделить рабочие и личные данные на одном компьютере.</p>
+              <table class="table">
+                <caption>Типы учётных записей Windows</caption>
+                <thead>
+                  <tr><th scope="col">Тип</th><th scope="col">Права</th><th scope="col">Когда использовать</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Администратор</td><td>Полный доступ, установка ПО</td><td>Настройка и обслуживание</td></tr>
+                  <tr><td>Стандартный</td><td>Работа с программами и файлами</td><td>Ежедневная работа</td></tr>
+                  <tr><td>Гость</td><td>Минимальные права</td><td>Временный доступ</td></tr>
+                  <tr><td>Учётная запись Microsoft</td><td>Синхронизация и восстановление</td><td>Домашние устройства</td></tr>
+                </tbody>
+              </table>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>профиль</li><li>администратор</li><li>стандартный пользователь</li><li>PIN</li><li>Windows Hello</li><li>права доступа</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://support.microsoft.com/ru-ru/windows" target="_blank" rel="noopener">Справка Microsoft — учётные записи Windows</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить скриншот рабочего стола Windows">
+                <img src="media/img/t25.png" alt="Рабочий стол Windows после входа в учётную запись" width="1920" height="1080" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Скриншот: Microsoft / PantheraLeo1359531 / Wikimedia Commons, Public domain</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-26" data-topic="26" data-category="os" aria-labelledby="h-tema-26">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">26</span>
+            <h2 id="h-tema-26">Управление автозагрузкой приложений</h2>
+            <button class="like" type="button" data-like="26" aria-pressed="false" aria-label="Поставить лайк теме 26">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="26">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Программы в автозагрузке запускаются вместе с системой и замедляют вход. Управлять ими можно в диспетчере задач на вкладке «Автозагрузка», в параметрах Windows и в планировщике заданий. Оценивайте влияние по столбцу «Влияние на запуск».</p>
+              <p>Не отключайте антивирус, драйверы и системные службы «наугад»: это может нарушить работу. Для глубокой диагностики используйте Autoruns, который показывает все точки автозапуска, включая задачи и расширения.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-26-1" type="button" aria-expanded="false" aria-controls="acc-26-1">Диспетчер задач<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-26-1" role="region" aria-labelledby="accbtn-26-1" hidden><p>Вкладка «Автозагрузка» показывает программы и влияние на запуск; ненужные можно отключить.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-26-2" type="button" aria-expanded="false" aria-controls="acc-26-2">Параметры Windows<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-26-2" role="region" aria-labelledby="accbtn-26-2" hidden><p>Раздел «Приложения → Автозагрузка» дублирует список и позволяет быстро переключать приложения.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-26-3" type="button" aria-expanded="false" aria-controls="acc-26-3">Планировщик и службы<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-26-3" role="region" aria-labelledby="accbtn-26-3" hidden><p>Задачи могут запускать программы по расписанию, а службы — работать в фоне. Отключайте только осознанно.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-26-4" type="button" aria-expanded="false" aria-controls="acc-26-4">Autoruns<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-26-4" role="region" aria-labelledby="accbtn-26-4" hidden><p>Утилита Sysinternals показывает все автозапуски и позволяет временно отключать записи.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>автозагрузка</li><li>влияние на запуск</li><li>планировщик заданий</li><li>служба</li><li>Autoruns</li><li>время входа</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/sysinternals/downloads/autoruns" target="_blank" rel="noopener">Microsoft Learn — Autoruns</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить скриншот диспетчера задач Windows">
+                <img src="media/img/t26.png" alt="Диспетчер задач Windows с вкладками процессов и автозагрузки" width="1920" height="1233" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Скриншот: Microsoft / PantheraLeo1359531 / Wikimedia Commons, Public domain</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-27" data-topic="27" data-category="os" aria-labelledby="h-tema-27">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">27</span>
+            <h2 id="h-tema-27">Очистка системы от временных файлов и мусора</h2>
+            <button class="like" type="button" data-like="27" aria-pressed="false" aria-label="Поставить лайк теме 27">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="27">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Временные файлы, кэши браузеров, остатки обновлений и файлы удалённых программ занимают место и могут замедлять работу. В Windows есть «Хранилище» и «Очистка диска», а также автоматическая функция «Контроль памяти», удаляющая ненужные файлы по расписанию.</p>
+              <p>Не удаляйте вручную содержимое папки Windows и WinSxS: для очистки компонентов используйте штатные средства. Перед удалением папки Windows.old убедитесь, что не собираетесь откатываться к предыдущей версии.</p>
+              <div class="tabs" data-tabs>
+                <div class="tabs__nav" role="tablist" aria-label="Способы очистки">
+                  <button class="tabs__btn is-active" id="tab-27-1" type="button" role="tab" aria-selected="true" aria-controls="panel-27-1">Встроенные средства</button>
+                  <button class="tabs__btn" id="tab-27-2" type="button" role="tab" aria-selected="false" aria-controls="panel-27-2" tabindex="-1">Вручную</button>
+                  <button class="tabs__btn" id="tab-27-3" type="button" role="tab" aria-selected="false" aria-controls="panel-27-3" tabindex="-1">Чего избегать</button>
+                </div>
+                <div class="tabs__panel" id="panel-27-1" role="tabpanel" aria-labelledby="tab-27-1">
+                  <p>«Параметры → Система → Память», «Очистка диска», «Контроль памяти» и удаление временных файлов в параметрах хранилища.</p>
+                </div>
+                <div class="tabs__panel" id="panel-27-2" role="tabpanel" aria-labelledby="tab-27-2" hidden>
+                  <p>Очистите корзину, папку загрузок, кэш браузеров и %temp%, удалите неиспользуемые программы.</p>
+                </div>
+                <div class="tabs__panel" id="panel-27-3" role="tabpanel" aria-labelledby="tab-27-3" hidden>
+                  <p>Не удаляйте файлы из C:\Windows, WinSxS и ProgramData вручную, не используйте сомнительные «чистильщики реестра».</p>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>временные файлы</li><li>кэш</li><li>Windows.old</li><li>WinSxS</li><li>контроль памяти</li><li>корзина</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://support.microsoft.com/ru-ru/windows" target="_blank" rel="noopener">Справка Microsoft — освобождение места на диске</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить скриншот проводника Windows 11">
+                <img src="media/img/t27.png" alt="Проводник Windows 11 с данными о накопителях и занятом месте" width="1267" height="777" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Скриншот: Microsoft / PantheraLeo1359531 / Wikimedia Commons, Public domain</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-28" data-topic="28" data-category="os" aria-labelledby="h-tema-28">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">28</span>
+            <h2 id="h-tema-28">Восстановление системы после сбоев</h2>
+            <button class="like" type="button" data-like="28" aria-pressed="false" aria-label="Поставить лайк теме 28">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="28">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Сбои проявляются синими экранами, зависаниями, ошибками загрузки или потерей драйверов. Сначала фиксируют код ошибки и время события, затем проверяют журналы, накопитель и память, отключают недавние обновления и устройства.</p>
+              <p>Инструменты восстановления: безопасный режим, среда восстановления WinRE, средство запуска, восстановление системы, сброс с сохранением файлов и резервная копия. Если диск повреждён, данные сначала копируют на другой носитель, а не «лечат» поверх.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-28-1" type="button" aria-expanded="false" aria-controls="acc-28-1">Фиксация ошибки<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-28-1" role="region" aria-labelledby="accbtn-28-1" hidden><p>Запишите код BSOD и действия перед сбоем, проверьте журнал событий и минидампы.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-28-2" type="button" aria-expanded="false" aria-controls="acc-28-2">Безопасный режим<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-28-2" role="region" aria-labelledby="accbtn-28-2" hidden><p>Загрузитесь с минимальным набором драйверов, чтобы найти конфликтующее устройство или программу.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-28-3" type="button" aria-expanded="false" aria-controls="acc-28-3">WinRE и восстановление<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-28-3" role="region" aria-labelledby="accbtn-28-3" hidden><p>Среда восстановления предлагает средство запуска, восстановление системы и сброс Windows.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-28-4" type="button" aria-expanded="false" aria-controls="acc-28-4">Диск и данные<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-28-4" role="region" aria-labelledby="accbtn-28-4" hidden><p>Проверьте SMART и файловую систему; при подозрении на отказ сначала скопируйте данные.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>BSOD</li><li>WinRE</li><li>безопасный режим</li><li>восстановление системы</li><li>минидамп</li><li>сброс Windows</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/windows-hardware/manufacture/desktop/windows-recovery-environment--windows-re--technical-reference" target="_blank" rel="noopener">Microsoft Learn — среда восстановления Windows</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: синий экран смерти Windows">
+                <img src="media/img/t28.jpg" alt="Синий экран смерти Windows 10 с QR-кодом и кодом ошибки" width="1920" height="1440" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Windows_10_Version_1703_Blue_Screen_of_Death.jpg" target="_blank" rel="noopener">Oops4321</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-29" data-topic="29" data-category="os" aria-labelledby="h-tema-29">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">29</span>
+            <h2 id="h-tema-29">Настройка сетевых параметров и подключения к интернету</h2>
+            <button class="like" type="button" data-like="29" aria-pressed="false" aria-label="Поставить лайк теме 29">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="29">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Для подключения к сети устройству нужны IP-адрес, маска подсети, шлюз и DNS-серверы. Дома обычно работает DHCP: адреса выдаёт роутер. Статический адрес задают вручную, если нужен постоянный доступ к принтеру или серверу.</p>
+              <p>Диагностика начинается с проверки кабеля и Wi-Fi, затем команд ipconfig, ping и tracert. Роутер настраивают через веб-интерфейс: имя сети, пароль WPA2/WPA3, гостевой доступ и обновление прошивки.</p>
+              <table class="table">
+                <caption>Основные сетевые параметры</caption>
+                <thead>
+                  <tr><th scope="col">Параметр</th><th scope="col">Пример</th><th scope="col">Назначение</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>IP-адрес</td><td>192.168.1.25</td><td>Адрес устройства в сети</td></tr>
+                  <tr><td>Маска</td><td>255.255.255.0</td><td>Граница локальной сети</td></tr>
+                  <tr><td>Шлюз</td><td>192.168.1.1</td><td>Выход в интернет через роутер</td></tr>
+                  <tr><td>DNS</td><td>1.1.1.1</td><td>Преобразование имён в адреса</td></tr>
+                  <tr><td>DHCP</td><td>Автоматически</td><td>Выдача параметров роутером</td></tr>
+                </tbody>
+              </table>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>IP-адрес</li><li>маска подсети</li><li>шлюз</li><li>DNS</li><li>DHCP</li><li>WPA3</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://support.microsoft.com/ru-ru/windows" target="_blank" rel="noopener">Справка Microsoft — сеть и интернет</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: Wi-Fi роутер ASUS TUF">
+                <img src="media/img/t29.jpg" alt="Wi-Fi роутер ASUS TUF 6500 с антеннами" width="1920" height="1298" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:ASUS_Wi-Fi_ROUTER_TUF_6500.jpg" target="_blank" rel="noopener">Dinkun Chen</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-30" data-topic="30" data-category="os" aria-labelledby="h-tema-30">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">30</span>
+            <h2 id="h-tema-30">Создание загрузочных носителей и работа с BIOS/UEFI</h2>
+            <button class="like" type="button" data-like="30" aria-pressed="false" aria-label="Поставить лайк теме 30">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="30">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Загрузочную флешку создают из ISO-образа с помощью Rufus, Media Creation Tool или Ventoy. Для UEFI выбирают схему GPT и FAT32, для старых систем — MBR. Запись уничтожает данные на носителе, а после создания полезно проверить загрузку.</p>
+              <p>BIOS/UEFI отвечает за инициализацию оборудования и порядок загрузки. В UEFI доступны Secure Boot, выбор режима накопителя, профили XMP/EXPO и обновление прошивки. Обновление BIOS выполняют только при необходимости, от сети или ИБП, строго по инструкции производителя.</p>
+              <div class="tabs" data-tabs>
+                <div class="tabs__nav" role="tablist" aria-label="Носители и BIOS/UEFI">
+                  <button class="tabs__btn is-active" id="tab-30-1" type="button" role="tab" aria-selected="true" aria-controls="panel-30-1">Носители</button>
+                  <button class="tabs__btn" id="tab-30-2" type="button" role="tab" aria-selected="false" aria-controls="panel-30-2" tabindex="-1">BIOS/UEFI</button>
+                  <button class="tabs__btn" id="tab-30-3" type="button" role="tab" aria-selected="false" aria-controls="panel-30-3" tabindex="-1">Обновление</button>
+                </div>
+                <div class="tabs__panel" id="panel-30-1" role="tabpanel" aria-labelledby="tab-30-1">
+                  <p>Rufus и Ventoy записывают ISO на USB. Проверяйте контрольную сумму образа и используйте исправный порт.</p>
+                </div>
+                <div class="tabs__panel" id="panel-30-2" role="tabpanel" aria-labelledby="tab-30-2" hidden>
+                  <p>Порядок загрузки, Secure Boot, CSM, режим SATA/AHCI и XMP. Не меняйте незнакомые параметры без необходимости.</p>
+                </div>
+                <div class="tabs__panel" id="panel-30-3" role="tabpanel" aria-labelledby="tab-30-3" hidden>
+                  <p>Прошивку берут только с сайта производителя платы или ноутбука. Прерывание обновления может вывести плату из строя.</p>
+                </div>
+              </div>
+              <a class="video-link" href="https://www.youtube.com/watch?v=pdFfbxDok6E" target="_blank" rel="noopener">
+                <img src="media/img/video-bios.jpg" alt="Обложка видео «Что такое BIOS/UEFI и стоит ли обновлять»" width="480" height="360" loading="lazy" decoding="async">
+                <span class="video-link__play" aria-hidden="true"></span>
+                <span class="video-link__text"><strong>Что такое BIOS/UEFI и стоит ли обновлять</strong><span>Видео на YouTube · откроется в новой вкладке</span></span>
+              </a>
+              <p class="media-note">Видеоинструкция размещена на YouTube и не входит в архив: для просмотра требуется интернет.</p>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>Rufus</li><li>Ventoy</li><li>GPT</li><li>Secure Boot</li><li>CSM</li><li>прошивка</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/windows-hardware/design/device-experiences/oem-secure-boot" target="_blank" rel="noopener">Microsoft Learn — Secure Boot</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: микросхема BIOS на материнской плате">
+                <img src="media/img/t30.jpg" alt="Микросхема BIOS AMI в корпусе Winbond на материнской плате" width="1920" height="1440" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Elitegroup_761GX-M754_-_AMIBIOS_(American_Megatrends)_in_a_Winbond_W39V040APZ-5491.jpg" target="_blank" rel="noopener">Raimond Spekking</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-31" data-topic="31" data-category="service" aria-labelledby="h-tema-31">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">31</span>
+            <h2 id="h-tema-31">Разделение и форматирование жесткого диска</h2>
+            <button class="like" type="button" data-like="31" aria-pressed="false" aria-label="Поставить лайк теме 31">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="31">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Разделение диска создаёт логические разделы, каждый со своей файловой системой. Для Windows используют NTFS, для флешек — exFAT или FAT32, для Linux — ext4. Схема разделов GPT подходит для UEFI и дисков большого объёма, MBR — для старых систем.</p>
+              <p>Форматирование бывает быстрым (сбрасывает таблицу файлов) и полным (проверяет поверхность). Для SSD полное форматирование не нужно; для HDD с ошибками полезно проверить поверхность. Разметку выполняют в «Управлении дисками» или diskpart, обязательно сохранив данные.</p>
+              <table class="table">
+                <caption>Файловые системы и их применение</caption>
+                <thead>
+                  <tr><th scope="col">Файловая система</th><th scope="col">Где используют</th><th scope="col">Особенности</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>NTFS</td><td>Системный диск Windows</td><td>Права доступа, журналирование, большие файлы</td></tr>
+                  <tr><td>FAT32</td><td>Загрузочные флешки, UEFI</td><td>Файл до 4 ГБ</td></tr>
+                  <tr><td>exFAT</td><td>Внешние накопители</td><td>Большие файлы, совместимость</td></tr>
+                  <tr><td>ext4</td><td>Linux</td><td>Журналирование, права</td></tr>
+                </tbody>
+              </table>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>раздел</li><li>GPT</li><li>MBR</li><li>NTFS</li><li>форматирование</li><li>diskpart</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/windows-server/storage/disk-management/overview-of-disk-management" target="_blank" rel="noopener">Microsoft Learn — управление дисками</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: пластина жёсткого диска">
+                <img src="media/img/t31.jpg" alt="Пластина жёсткого диска Western Digital Caviar крупным планом" width="1920" height="1280" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Hard_disk_drive_platter,_Western_Digital_Caviar_250Gb_WD2500AAKS.jpg" target="_blank" rel="noopener">Mk2010</a> / Wikimedia Commons, CC BY 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-32" data-topic="32" data-category="service" aria-labelledby="h-tema-32">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">32</span>
+            <h2 id="h-tema-32">Создание и восстановление точек восстановления системы</h2>
+            <button class="like" type="button" data-like="32" aria-pressed="false" aria-label="Поставить лайк теме 32">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="32">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Точка восстановления фиксирует состояние системных файлов, реестра, драйверов и установленных программ. Она создаётся автоматически перед крупными обновлениями и вручную перед рискованными изменениями, а откат возвращает систему к этому состоянию.</p>
+              <p>Личные файлы точка восстановления не защищает — для них нужны резервные копии. Для работы функции включите защиту системного диска и выделите место под теневые копии; старые точки удаляются автоматически.</p>
+              <div class="acc" data-accordion>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-32-1" type="button" aria-expanded="false" aria-controls="acc-32-1">Включите защиту<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-32-1" role="region" aria-labelledby="accbtn-32-1" hidden><p>В свойствах системы выберите диск и включите защиту, задайте объём для точек восстановления.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-32-2" type="button" aria-expanded="false" aria-controls="acc-32-2">Создайте точку<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-32-2" role="region" aria-labelledby="accbtn-32-2" hidden><p>Перед установкой драйвера или программы нажмите «Создать» и дайте точке понятное имя.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-32-3" type="button" aria-expanded="false" aria-controls="acc-32-3">Выполните откат<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-32-3" role="region" aria-labelledby="accbtn-32-3" hidden><p>Запустите «Восстановление системы», выберите точку и подтвердите перезагрузку.</p></div>
+                </div>
+                <div class="acc__item">
+                  <button class="acc__btn" id="accbtn-32-4" type="button" aria-expanded="false" aria-controls="acc-32-4">Проверьте результат<span class="acc__sign" aria-hidden="true"></span></button>
+                  <div class="acc__panel" id="acc-32-4" role="region" aria-labelledby="accbtn-32-4" hidden><p>После отката проверьте работу программ и обновлений; при необходимости повторите с другой точкой.</p></div>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>точка восстановления</li><li>защита системы</li><li>теневая копия</li><li>откат</li><li>драйвер</li><li>резервная копия</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/windows/win32/vss/volume-shadow-copy-service-portal" target="_blank" rel="noopener">Microsoft Learn — служба теневого копирования</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить схему точек восстановления">
+                <img src="media/img/t32.svg" alt="Схема: точка восстановления, изменения в системе, вторая точка, сбой и откат" width="1200" height="540" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Схема: автор проекта. Откат возвращает системные файлы к выбранной точке.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-33" data-topic="33" data-category="service" aria-labelledby="h-tema-33">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">33</span>
+            <h2 id="h-tema-33">Контроль безопасности и резервное копирование данных</h2>
+            <button class="like" type="button" data-like="33" aria-pressed="false" aria-label="Поставить лайк теме 33">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="33">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Контроль безопасности — это регулярная проверка обновлений, антивируса, брандмауэра, учётных записей и журналов. Важно ограничивать права, использовать двухфакторную аутентификацию и шифрование, а также следить за подключёнными устройствами.</p>
+              <p>Резервирование дополняет защиту: копии хранят на отдельном носителе и в другом месте, а восстановление проверяют на практике. Для дома подходит внешний диск или NAS, для важных данных — облако и офлайн-копия.</p>
+              <div class="tabs" data-tabs>
+                <div class="tabs__nav" role="tablist" aria-label="Безопасность и копии">
+                  <button class="tabs__btn is-active" id="tab-33-1" type="button" role="tab" aria-selected="true" aria-controls="panel-33-1">Защита</button>
+                  <button class="tabs__btn" id="tab-33-2" type="button" role="tab" aria-selected="false" aria-controls="panel-33-2" tabindex="-1">Копии</button>
+                  <button class="tabs__btn" id="tab-33-3" type="button" role="tab" aria-selected="false" aria-controls="panel-33-3" tabindex="-1">Проверка</button>
+                </div>
+                <div class="tabs__panel" id="panel-33-1" role="tabpanel" aria-labelledby="tab-33-1">
+                  <p>Обновления, антивирус, брандмауэр, сложные пароли и 2FA, минимальные права, шифрование диска.</p>
+                </div>
+                <div class="tabs__panel" id="panel-33-2" role="tabpanel" aria-labelledby="tab-33-2" hidden>
+                  <p>Правило 3-2-1: три копии, два типа носителей, одна вне основного места. Отдельно храните копию от шифровальщиков.</p>
+                </div>
+                <div class="tabs__panel" id="panel-33-3" role="tabpanel" aria-labelledby="tab-33-3" hidden>
+                  <p>Раз в квартал восстанавливайте файлы из копии и проверяйте журналы доступа, чтобы убедиться в работоспособности схемы.</p>
+                </div>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>аудит</li><li>2FA</li><li>шифрование</li><li>NAS</li><li>3-2-1</li><li>восстановление</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/windows/security/" target="_blank" rel="noopener">Microsoft Learn — безопасность Windows</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: сетевой накопитель Synology">
+                <img src="media/img/t33.jpg" alt="Сетевой накопитель Synology NAS с открытой передней панелью и дисками" width="1920" height="1440" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Synology_nas_413j_front_open.jpg" target="_blank" rel="noopener">Korrupt</a> / Wikimedia Commons, CC BY 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-34" data-topic="34" data-category="service" aria-labelledby="h-tema-34">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">34</span>
+            <h2 id="h-tema-34">Работа с реестром и системными службами</h2>
+            <button class="like" type="button" data-like="34" aria-pressed="false" aria-label="Поставить лайк теме 34">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="34">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Реестр — иерархическая база настроек Windows. Основные ветви: HKEY_CURRENT_USER для текущего пользователя и HKEY_LOCAL_MACHINE для всей системы. Параметры хранятся в разделах и значениях; перед правкой обязательно делайте экспорт нужной ветви.</p>
+              <p>Службы — фоновые процессы, запускаемые системой. В services.msc можно изменить тип запуска, но отключение службы без понимания зависимостей ломает обновления, сеть или безопасность. Для восстановления используйте «Свойства → Зависимости».</p>
+              <table class="table">
+                <caption>Типы запуска служб Windows</caption>
+                <thead>
+                  <tr><th scope="col">Тип</th><th scope="col">Когда запускается</th><th scope="col">Пример</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Автоматически</td><td>При старте системы</td><td>Сетевые службы</td></tr>
+                  <tr><td>Автоматически (отложенно)</td><td>После загрузки</td><td>Некоторые фоновые задачи</td></tr>
+                  <tr><td>Вручную</td><td>По запросу программы</td><td>Служба печати</td></tr>
+                  <tr><td>Отключена</td><td>Не запускается</td><td>Неиспользуемые компоненты</td></tr>
+                </tbody>
+              </table>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>реестр</li><li>HKEY_LOCAL_MACHINE</li><li>regedit</li><li>экспорт ветви</li><li>services.msc</li><li>зависимости</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/windows/win32/sysinfo/registry" target="_blank" rel="noopener">Microsoft Learn — реестр Windows</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить скриншот редактора реестра">
+                <img src="media/img/t34.png" alt="Окно редактора реестра Windows с деревом разделов" width="1366" height="768" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Скриншот: <a href="https://commons.wikimedia.org/wiki/File:Captura_de_tela_janela_do_RegEdit.png" target="_blank" rel="noopener">MG34W</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-35" data-topic="35" data-category="service" aria-labelledby="h-tema-35">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">35</span>
+            <h2 id="h-tema-35">Комплексное техническое обслуживание ПК</h2>
+            <button class="like" type="button" data-like="35" aria-pressed="false" aria-label="Поставить лайк теме 35">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="35">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Комплексное обслуживание объединяет аппаратную и программную части: очистку от пыли, проверку температур и креплений, диагностику накопителей, обновления, антивирусную проверку, резервные копии и контроль питания. Работы удобно проводить по чек-листу и записывать в журнал.</p>
+              <p>Периодичность зависит от нагрузки и условий: офисный ПК достаточно обслуживать раз в год, пыльное или круглосуточное устройство — чаще. Перед работами предупредите пользователя, сохраните данные и подготовьте резервный план.</p>
+              <div class="video">
+                <video controls preload="metadata" width="1280" height="720">
+                  <source src="media/video/hdd-defective.webm" type="video/webm">
+                  Ваш браузер не поддерживает видео. <a href="media/video/hdd-defective.webm">Скачать ролик</a>.
+                </video>
+              </div>
+              <p class="media-note">Видео: Smial / Wikimedia Commons, FAL. <a href="https://commons.wikimedia.org/wiki/File:Defective_hard_drive.webm" target="_blank" rel="noopener">Источник</a>. Локальный файл, интернет не нужен.</p>
+              <div class="audio-grid">
+                <figure class="audio-card">
+                  <figcaption>Аудио 1. Щелчки неисправного жёсткого диска</figcaption>
+                  <audio controls preload="none" src="media/audio/hdd-clicking.ogg"></audio>
+                  <p class="media-note">Запись: Zzptichka / Wikimedia Commons, Public domain. <a href="https://commons.wikimedia.org/wiki/File:WD_bad_heads_click_of_death.ogg" target="_blank" rel="noopener">Источник</a></p>
+                </figure>
+                <figure class="audio-card">
+                  <figcaption>Аудио 2. Повторы чтения на повреждённой области HDD</figcaption>
+                  <audio controls preload="none" src="media/audio/hdd-bad-sectors.ogg"></audio>
+                  <p class="media-note">Запись: AlepouTheFox / Wikimedia Commons, CC0. <a href="https://commons.wikimedia.org/wiki/File:WD102AA_Scratched_area_read_retries.ogg" target="_blank" rel="noopener">Источник</a></p>
+                </figure>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>чек-лист</li><li>профилактика</li><li>SMART</li><li>термопаста</li><li>журнал</li><li>ИБП</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://ru.wikipedia.org/wiki/Техническое_обслуживание" target="_blank" rel="noopener">Wikipedia — «Техническое обслуживание»</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: ремонт компьютера">
+                <img src="media/img/t35.jpg" alt="Мастер выполняет ремонт компьютера с инструментом в руках" width="1920" height="1272" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Computer_repair_in_progress.jpg" target="_blank" rel="noopener">Vintechcomputerservices</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="topic" id="tema-36" data-topic="36" data-category="service" aria-labelledby="h-tema-36">
+          <div class="topic__head">
+            <span class="topic__num" aria-hidden="true">36</span>
+            <h2 id="h-tema-36">Контрольный урок по настройке ПО и работе с утилитами</h2>
+            <button class="like" type="button" data-like="36" aria-pressed="false" aria-label="Поставить лайк теме 36">
+              <span class="like__icon" aria-hidden="true">♥</span><span class="like__count" data-count="36">0</span>
+            </button>
+          </div>
+          <div class="topic__body">
+            <div class="topic__prose">
+              <p>Контрольный урок проверяет практические навыки: подготовку системы, работу с утилитами, резервное копирование, восстановление и базовую диагностику. Полезно уметь объяснить, зачем нужна каждая операция и какие риски она несёт.</p>
+              <p>Пройдите короткий тест ниже — он охватывает ключевые понятия курса. Результат считается автоматически, без отправки данных на сервер.</p>
+              <div class="quiz" data-quiz aria-live="polite">
+                <p class="quiz__progress">Отвечено: <span data-quiz-current>0</span> из <span data-quiz-total>5</span></p>
+                <div class="quiz__item" data-quiz-item>
+                  <p class="quiz__q">1. Что означает схема разделов GPT?</p>
+                  <div class="quiz__answers">
+                    <button class="quiz__answer" type="button" data-correct="true">Современная схема разделов для UEFI</button>
+                    <button class="quiz__answer" type="button" data-correct="false">Файловая система Windows</button>
+                    <button class="quiz__answer" type="button" data-correct="false">Тип оперативной памяти</button>
+                  </div>
+                  <p class="quiz__feedback"></p>
+                </div>
+                <div class="quiz__item" data-quiz-item>
+                  <p class="quiz__q">2. Какая утилита показывает температуры и частоты компонентов?</p>
+                  <div class="quiz__answers">
+                    <button class="quiz__answer" type="button" data-correct="true">HWiNFO</button>
+                    <button class="quiz__answer" type="button" data-correct="false">7-Zip</button>
+                    <button class="quiz__answer" type="button" data-correct="false">Rufus</button>
+                  </div>
+                  <p class="quiz__feedback"></p>
+                </div>
+                <div class="quiz__item" data-quiz-item>
+                  <p class="quiz__q">3. Для чего нужна утилита Autoruns?</p>
+                  <div class="quiz__answers">
+                    <button class="quiz__answer" type="button" data-correct="true">Показывает все точки автозапуска</button>
+                    <button class="quiz__answer" type="button" data-correct="false">Сжимает файлы в архив</button>
+                    <button class="quiz__answer" type="button" data-correct="false">Записывает ISO на флешку</button>
+                  </div>
+                  <p class="quiz__feedback"></p>
+                </div>
+                <div class="quiz__item" data-quiz-item>
+                  <p class="quiz__q">4. Что описывает правило 3-2-1?</p>
+                  <div class="quiz__answers">
+                    <button class="quiz__answer" type="button" data-correct="true">Схему резервного копирования</button>
+                    <button class="quiz__answer" type="button" data-correct="false">Порядок разделов диска</button>
+                    <button class="quiz__answer" type="button" data-correct="false">Типы учётных записей</button>
+                  </div>
+                  <p class="quiz__feedback"></p>
+                </div>
+                <div class="quiz__item" data-quiz-item>
+                  <p class="quiz__q">5. Что делает Secure Boot?</p>
+                  <div class="quiz__answers">
+                    <button class="quiz__answer" type="button" data-correct="true">Блокирует загрузку неподписанных загрузчиков</button>
+                    <button class="quiz__answer" type="button" data-correct="false">Ускоряет работу жёсткого диска</button>
+                    <button class="quiz__answer" type="button" data-correct="false">Шифрует пользовательские файлы</button>
+                  </div>
+                  <p class="quiz__feedback"></p>
+                </div>
+                <p class="quiz__result" data-quiz-result hidden></p>
+                <button class="quiz__restart" type="button" data-quiz-restart hidden>Пройти заново</button>
+              </div>
+              <h3>Ключевые понятия</h3>
+              <ul class="chips">
+                <li>диагностика</li><li>настройка</li><li>утилиты</li><li>резервное копирование</li><li>UEFI</li><li>безопасность</li>
+              </ul>
+              <p class="source"><span class="source__label">Источник:</span> <a href="https://learn.microsoft.com/ru-ru/training/" target="_blank" rel="noopener">Microsoft Learn — учебные курсы</a></p>
+            </div>
+            <figure class="figure">
+              <button class="figure__zoom" type="button" aria-label="Увеличить фото: компьютерный класс">
+                <img src="media/img/t36.jpg" alt="Компьютерный класс с рядами рабочих мест" width="1920" height="1440" loading="lazy" decoding="async">
+              </button>
+              <figcaption>Фото: <a href="https://commons.wikimedia.org/wiki/File:Computer_classroom.JPG" target="_blank" rel="noopener">Antonio Chaves</a> / Wikimedia Commons, CC BY-SA 4.0</figcaption>
+            </figure>
+          </div>
+        </section>
+
+      </div>
+
+      <section class="feedback" id="feedback" aria-labelledby="feedback-title">
+        <div class="section-head">
+          <p class="eyebrow">Обратная связь</p>
+          <h2 id="feedback-title">Задать вопрос по теме</h2>
+          <p>Форма проверяется на стороне браузера: данные никуда не отправляются. Поля со звёздочкой обязательны.</p>
+        </div>
+        <form class="form" id="feedback-form" novalidate>
+          <div class="field">
+            <label for="f-name">Имя *</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" aria-describedby="err-name">
+            <p class="error" id="err-name" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-email">Email *</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" aria-describedby="err-email">
+            <p class="error" id="err-email" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-topic">Тема *</label>
+            <select id="f-topic" name="topic" aria-describedby="err-topic">
+              <option value="">Выберите тему</option>
+              <optgroup label="Аппаратное обеспечение">
+                <option value="1">01. Основные понятия аппаратного обеспечения</option>
+                <option value="2">02. Классификация компьютеров</option>
+                <option value="3">03. Архитектура фон Неймана</option>
+                <option value="4">04. Системный блок</option>
+                <option value="5">05. Материнская плата</option>
+                <option value="6">06. Процессор</option>
+                <option value="7">07. Память и накопители</option>
+                <option value="8">08. Блок питания и периферия</option>
+                <option value="9">09. Охлаждение</option>
+                <option value="10">10. Жизненный цикл ПК</option>
+                <option value="11">11. Сборка и разборка</option>
+                <option value="12">12. Обслуживание «железа»</option>
+              </optgroup>
+              <optgroup label="Программное обеспечение и ОС">
+                <option value="13">13. Понятие программного обеспечения</option>
+                <option value="14">14. Функции ОС</option>
+                <option value="15">15. Драйверы и служебные программы</option>
+                <option value="16">16. Утилиты диагностики</option>
+                <option value="17">17. Мониторинг температуры</option>
+                <option value="18">18. Антивирусы и защита</option>
+                <option value="19">19. Архиваторы и менеджеры файлов</option>
+                <option value="20">20. Резервное копирование</option>
+                <option value="21">21. Оптимизация ОС</option>
+                <option value="22">22. Подготовка к установке ОС</option>
+              </optgroup>
+              <optgroup label="Установка и настройка ОС">
+                <option value="23">23. Установка Windows</option>
+                <option value="24">24. Установка и настройка ОС</option>
+                <option value="25">25. Учётные записи</option>
+                <option value="26">26. Автозагрузка</option>
+                <option value="27">27. Очистка системы</option>
+                <option value="28">28. Восстановление после сбоев</option>
+                <option value="29">29. Сеть и интернет</option>
+                <option value="30">30. BIOS/UEFI</option>
+              </optgroup>
+              <optgroup label="Обслуживание и безопасность">
+                <option value="31">31. Разделы и форматирование</option>
+                <option value="32">32. Точки восстановления</option>
+                <option value="33">33. Безопасность и бэкап</option>
+                <option value="34">34. Реестр и службы</option>
+                <option value="35">35. Комплексное ТО</option>
+                <option value="36">36. Контрольный урок</option>
+              </optgroup>
+              <option value="other">Другое</option>
+            </select>
+            <p class="error" id="err-topic" aria-live="polite"></p>
+          </div>
+          <div class="field field--wide">
+            <label for="f-message">Сообщение *</label>
+            <textarea id="f-message" name="message" rows="5" placeholder="Опишите вопрос: что случилось, какая ОС и что уже пробовали" aria-describedby="err-message"></textarea>
+            <p class="error" id="err-message" aria-live="polite"></p>
+          </div>
+          <div class="form__actions">
+            <button class="btn btn--primary" type="submit">Отправить</button>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer" id="sources">
+    <div class="footer__grid">
+      <div>
+        <h2>Обслуживание и настройка ПК</h2>
+        <p>Учебный одностраничный сайт по СРС 1.2 (РО 1.2): 36 тем, реальные медиа с указанием авторов, интерактив на чистом JavaScript.</p>
+      </div>
+      <div>
+        <h2>Студент</h2>
+        <p>ФИО: —<br>Группа: —<br>Курс: —<br>Год: 2026</p>
+      </div>
+      <div>
+        <h2>Источники</h2>
+        <ul class="footer__links">
+          <li><a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+          <li><a href="https://learn.microsoft.com/ru-ru/windows/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+          <li><a href="https://www.intel.com/content/www/us/en/ark.html" target="_blank" rel="noopener">Intel ARK</a></li>
+          <li><a href="https://www.amd.com/en/products/processors.html" target="_blank" rel="noopener">AMD</a></li>
+          <li><a href="https://www.jedec.org/" target="_blank" rel="noopener">JEDEC</a></li>
+          <li><a href="https://nvmexpress.org/" target="_blank" rel="noopener">NVMe Express</a></li>
+          <li><a href="https://pcisig.com/" target="_blank" rel="noopener">PCI-SIG</a></li>
+          <li><a href="https://uefi.org/" target="_blank" rel="noopener">UEFI Forum</a></li>
+          <li><a href="https://www.7-zip.org/" target="_blank" rel="noopener">7-Zip</a></li>
+          <li><a href="https://rufus.ie/ru/" target="_blank" rel="noopener">Rufus</a></li>
+          <li><a href="https://www.hwinfo.com/" target="_blank" rel="noopener">HWiNFO</a></li>
+          <li><a href="https://www.veeam.com/windows-endpoint-server-backup-free.html" target="_blank" rel="noopener">Veeam Agent</a></li>
+          <li><a href="https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data" target="_blank" rel="noopener">Backblaze Drive Stats</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Проверка качества</h2>
+        <p>HTML5 проверен через W3C Validator, консоль браузера без ошибок, макет проверен на трёх размерах экрана.</p>
+        <p><a href="https://validator.w3.org/" target="_blank" rel="noopener">validator.w3.org</a></p>
+        <p>Обновлено: <span class="js-updated">—</span></p>
+        <p>Вы посетили сайт: <span id="visit-count">1</span> раз(а)</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 · Учебный проект СРС 1.2. Изображения принадлежат их авторам и используются по свободным лицензиям.</p>
+      <button class="btn btn--small" id="to-top-footer" type="button">Наверх ↑</button>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Наверх" hidden>
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+      <path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg>
+  </button>
+
+  <div class="modal" id="img-modal" role="dialog" aria-modal="true" aria-labelledby="modal-caption" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__box" role="document">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+      <img class="modal__img" id="modal-img" src="media/img/favicon.svg" alt="">
+      <p class="modal__caption" id="modal-caption"></p>
+    </div>
+  </div>
+</body>
+</html>
